@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SaaS Bill Savings Calculator — Self-Hosting ROI (2026) | DevStack Radar</title>
+  <meta name="description" content="Calculate how much your team saves annually by replacing paid SaaS tools with open-source apps on a budget VPS." />
+  
+  <meta name="google-site-verification" content="sJf1OYr3K-nLlQD9HvGe9j37qb3C2eulbRyPVhyZ_Iw" />
+  
+  <link rel="canonical" href="https://devstack-radar-site.seuedusunhao.workers.dev/calculator/" />
+  <link rel="alternate" type="application/rss+xml" title="DevStack Radar RSS" href="../rss.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SaaS Bill Savings Calculator — Self-Hosting ROI (2026) | DevStack Radar" />
+  <meta property="og:description" content="Calculate how much your team saves annually by replacing paid SaaS tools with open-source apps on a budget VPS." />
+  <meta property="og:url" content="https://devstack-radar-site.seuedusunhao.workers.dev/calculator/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="stylesheet" href="../styles.css" />
+  
+  
+  
+  
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "791597631f3147f58a7eb2828c21bd18"}'></script>
+  
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <a class="brand" href="../"><span class="brand-dot"></span>DevStack Radar</a>
+      <div class="nav-links">
+        
+        <a href="../" class="">Home</a>
+        <a href="../ai/" class="">AI Radar</a>
+        <a href="../llm-pricing/" class="">LLM Pricing</a>
+        <a href="../vps/" class="">VPS Deals</a>
+        <a href="../free-tier/" class="">Free Tiers</a>
+        <a href="../alternatives/" class="">Alternatives</a>
+        <a href="../compare/" class="">Compare</a>
+        <a href="../calculator/" class="active">Savings Calc</a>
+        <a href="../submit/" class="">Submit</a>
+        
+        
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    
+<section class="hero">
+  <h1>SaaS Bill Savings Calculator — Self-Hosting ROI (2026)</h1>
+  <p>Select the paid SaaS subscriptions your team uses today and see how much you can save every year by switching to open-source alternatives on a budget VPS.</p>
+</section>
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(310px,1fr))">
+  <div class="card">
+    <h2 style="margin:0 0 12px;font-size:17px">1. Configure Your Team & Paid SaaS Stack</h2>
+    <label class="sub" for="teamSize">Team Size: <strong id="teamLabel">5</strong> users</label>
+    <input id="teamSize" type="range" min="1" max="50" value="5" style="width:100%;margin:8px 0 14px" />
+    <div id="saasChecks" style="display:grid;gap:8px"></div>
+  </div>
+  <div class="card">
+    <h2 style="margin:0 0 12px;font-size:17px">2. Your Estimated Annual Savings</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px">
+      <div style="background:var(--surface-2);padding:12px;border-radius:10px">
+        <div class="sub">Current Paid SaaS / yr</div>
+        <div id="curSpend" style="font-size:24px;font-weight:800;color:var(--amber)">$0</div>
+      </div>
+      <div style="background:var(--surface-2);padding:12px;border-radius:10px">
+        <div class="sub">Self-Hosted VPS / yr</div>
+        <div id="vpsSpend" style="font-size:24px;font-weight:800;color:var(--blue)">$48</div>
+      </div>
+    </div>
+    <div style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);padding:14px;border-radius:10px;margin-bottom:14px">
+      <div class="sub">Estimated Annual Savings</div>
+      <div id="netSavings" style="font-size:30px;font-weight:800;color:var(--green)">$0 / yr</div>
+    </div>
+    <div id="stackList" class="sub"></div>
+  </div>
+</div>
+
+<section class="aff-box">
+  <h2 style="margin:0 0 8px;font-size:18px">Host Your Entire Open-Source Stack on 1 Budget VPS</h2>
+  <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">One 2–4 GB KVM server running Coolify or Docker Compose easily handles 3–5 self-hosted team apps.</p>
+  <div class="grid-4">
+    
+    <div class="card">
+      <span class="pill green" style="width:fit-content">Best Under $2/mo</span>
+      <h3>RackNerd · $11/yr</h3>
+      <p>Annual KVM VPS promos often starting around $11–$25/yr across US &amp; EU nodes.</p>
+      <div class="card-foot"><a class="btn" href="https://my.racknerd.com/aff.php?aff=23092" target="_blank" rel="sponsored noopener noreferrer">Get RackNerd</a></div>
+    </div>
+    
+    <div class="card">
+      <span class="pill green" style="width:fit-content">Budget Los Angeles</span>
+      <h3>CloudCone · $15/yr</h3>
+      <p>Hourly &amp; annual SSD KVM VPS deals in Los Angeles, great for self-hosting &amp; side projects.</p>
+      <div class="card-foot"><a class="btn" href="https://app.cloudcone.com/?ref=15122" target="_blank" rel="sponsored noopener noreferrer">Get CloudCone</a></div>
+    </div>
+    
+    <div class="card">
+      <span class="pill green" style="width:fit-content">Best Price/Perf</span>
+      <h3>Hetzner Cloud · €3.79/mo</h3>
+      <p>High-reliability EU &amp; US cloud servers with NVMe SSDs and generous bandwidth.</p>
+      <div class="card-foot"><a class="btn" href="https://www.hetzner.com/cloud" target="_blank" rel="sponsored noopener noreferrer">Get Hetzner Cloud</a></div>
+    </div>
+    
+  </div>
+</section>
+
+<script>
+const ITEMS = [
+  { id:'notion', name:'Notion Plus', perUser:10, flat:0, alt:'AppFlowy / Outline', link:'../alternatives/notion/', on:true },
+  { id:'slack', name:'Slack Pro', perUser:8.75, flat:0, alt:'Mattermost / Zulip', link:'../alternatives/slack/', on:true },
+  { id:'chatgpt', name:'ChatGPT Plus / Team', perUser:20, flat:0, alt:'Open WebUI + API', link:'../alternatives/chatgpt-plus/', on:true },
+  { id:'vercel', name:'Vercel Pro', perUser:20, flat:0, alt:'Coolify / Dokploy', link:'../alternatives/vercel/', on:true },
+  { id:'zapier', name:'Zapier Professional', perUser:0, flat:49, alt:'n8n / Activepieces', link:'../alternatives/zapier/', on:false },
+  { id:'airtable', name:'Airtable Team', perUser:20, flat:0, alt:'NocoDB / Baserow', link:'../alternatives/airtable/', on:false },
+  { id:'linear', name:'Linear / Jira', perUser:10, flat:0, alt:'Plane / Huly', link:'../alternatives/linear/', on:false },
+  { id:'datadog', name:'Datadog / Uptime SaaS', perUser:0, flat:35, alt:'Uptime Kuma / SigNoz', link:'../alternatives/datadog/', on:false },
+  { id:'1password', name:'1Password Business', perUser:8, flat:0, alt:'Vaultwarden', link:'../alternatives/1password/', on:false },
+  { id:'calendly', name:'Calendly Standard', perUser:12, flat:0, alt:'Cal.com', link:'../alternatives/calendly/', on:false },
+];
+const box = document.getElementById('saasChecks');
+box.innerHTML = ITEMS.map(x => `
+  <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;cursor:pointer">
+    <span><input type="checkbox" data-id="${x.id}" ${x.on?'checked':''}/> <strong>${x.name}</strong></span>
+    <span class="sub">${x.perUser ? '$'+x.perUser+'/user/mo' : '$'+x.flat+'/mo'}</span>
+  </label>
+`).join('');
+
+function recalc(){
+  const users = Number(document.getElementById('teamSize').value || 5);
+  document.getElementById('teamLabel').textContent = users;
+  const checked = Array.from(box.querySelectorAll('input:checked')).map(i => ITEMS.find(x => x.id === i.dataset.id));
+  const annualSaas = checked.reduce((sum, x) => sum + ((x.perUser * users) + x.flat) * 12, 0);
+  const vpsCost = checked.length <= 2 ? 15 : (checked.length <= 5 ? 48 : 96);
+  const savings = Math.max(0, annualSaas - vpsCost);
+  document.getElementById('curSpend').textContent = '$' + Math.round(annualSaas).toLocaleString();
+  document.getElementById('vpsSpend').textContent = '$' + vpsCost;
+  document.getElementById('netSavings').textContent = '$' + Math.round(savings).toLocaleString() + ' / yr';
+  document.getElementById('stackList').innerHTML = checked.length
+    ? '<strong>Recommended Open-Source Replacements:</strong><br>' + checked.map(x => `• ${x.name} → <a href="${x.link}">${x.alt}</a>`).join('<br>')
+    : 'Select at least one SaaS tool on the left.';
+}
+document.getElementById('teamSize').addEventListener('input', recalc);
+box.addEventListener('change', recalc);
+recalc();
+</script>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+        <div><strong>DevStack Radar</strong> · Updated 2026-12-20 08:00 UTC · Built for indie hackers & self-hosters.</div>
+        
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a href="../about/">About</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+          <a href="../contact/">Contact</a>
+          <a href="../rss.xml">RSS</a>
+          <a href="../sitemap.xml">Sitemap</a>
+        </div>
+        
+      </div>
+      <div style="margin-top:6px">Some links on this site are affiliate links. If you purchase through them, we may earn a small commission at no extra cost to you.</div>
+    </div>
+  </footer>
+</body>
+</html>
