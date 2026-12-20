@@ -1,7 +1,7 @@
 # DevStack Radar — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-20 08:30 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-20 09:29 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://devstack-radar-site.seuedusunhao.workers.dev/ai/)
