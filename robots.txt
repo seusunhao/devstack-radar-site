@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seusunhao.github.io/devstack-radar-site/sitemap.xml
