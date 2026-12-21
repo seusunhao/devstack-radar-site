@@ -1,7 +1,7 @@
 # DevStack Radar — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-21 08:01 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-21 14:02 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://devstack-radar-site.seuedusunhao.workers.dev/ai/)
@@ -13,14 +13,14 @@
 - [Head-to-Head SaaS & VPS Comparisons](https://devstack-radar-site.seuedusunhao.workers.dev/compare/)
 
 ## Today's Top Open-Source AI Picks
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 325,901) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,002) — The agent that grows with you
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 222,451) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 217,406) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 190,905) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,655) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,456) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,077) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 326,056) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,078) — The agent that grows with you
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 222,571) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 217,563) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 190,935) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,659) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,465) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,090) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
 
 ## Cheapest Live LLM APIs (per 1M Tokens)
 - `mistralai/mistral-nemo` — Input `$0.029` / Output `$0.030` (131K ctx)
@@ -35,10 +35,10 @@
 ## Fresh Budget VPS Promos
 - **[Monthly vs Yearly](https://lowendspirit.com/discussion/11858/monthly-vs-yearly)**
 - **[GreenCloudVPS breached](https://lowendspirit.com/discussion/11859/greencloudvps-breached)**
+- **[I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play](https://lowendbox.com/blog/ive-been-playing-dd-since-1979-heres-why-i-like-safety-tools-for-online-play/)**
 - **[KVM VPS Hosting with Unlimited Bandwidth + 10Gbps Kansas VPS - 20% OFF Recurring](https://lowendspirit.com/discussion/11849/kvm-vps-hosting-with-unlimited-bandwidth-10gbps-kansas-vps-20-off-recurring)**
 - **[[Review] NoackHosting - Sweden VPS](https://lowendspirit.com/discussion/11851/review-noackhosting-sweden-vps)** (`Sweden`)
 - **[MetalVPS US-East Kimsufi KS-1-B Bare Metal Dedicated Server Share!](https://lowendspirit.com/discussion/11850/metalvps-us-east-kimsufi-ks-1-b-bare-metal-dedicated-server-share)** (`32 GB DDR4 · US`)
-- **[Looking to buy 100x KS-LE-6 from OVH, send your offers here](https://lowendspirit.com/discussion/11852/looking-to-buy-100x-ks-le-6-from-ovh-send-your-offers-here)** (`128GB RAM · US`)
 
 ## Popular Self-Hosted SaaS Alternative Guides
 - [Best Open-Source Alternatives to Notion](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/notion/) — AFFiNE, AppFlowy, SiYuan
