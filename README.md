@@ -1,7 +1,7 @@
 # DevStack Radar — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-21 14:02 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-21 17:14 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://devstack-radar-site.seuedusunhao.workers.dev/ai/)
@@ -33,12 +33,12 @@
 - `qwen/qwen4-35b-a3b` — Input `$0.020` / Output `$0.150` (1048K ctx)
 
 ## Fresh Budget VPS Promos
-- **[Monthly vs Yearly](https://lowendspirit.com/discussion/11858/monthly-vs-yearly)**
-- **[GreenCloudVPS breached](https://lowendspirit.com/discussion/11859/greencloudvps-breached)**
-- **[I’ve Been Playing D&D Since 1979. Here’s Why I Like Safety Tools for Online Play](https://lowendbox.com/blog/ive-been-playing-dd-since-1979-heres-why-i-like-safety-tools-for-online-play/)**
 - **[KVM VPS Hosting with Unlimited Bandwidth + 10Gbps Kansas VPS - 20% OFF Recurring](https://lowendspirit.com/discussion/11849/kvm-vps-hosting-with-unlimited-bandwidth-10gbps-kansas-vps-20-off-recurring)**
-- **[[Review] NoackHosting - Sweden VPS](https://lowendspirit.com/discussion/11851/review-noackhosting-sweden-vps)** (`Sweden`)
 - **[MetalVPS US-East Kimsufi KS-1-B Bare Metal Dedicated Server Share!](https://lowendspirit.com/discussion/11850/metalvps-us-east-kimsufi-ks-1-b-bare-metal-dedicated-server-share)** (`32 GB DDR4 · US`)
+- **[OVH servers for transfer [EU] KS-5 32GB 2x450GB GRA | KS-STOR 16GB 1x500GB + 4x4TB RBX](https://lowendspirit.com/discussion/11855/ovh-servers-for-transfer-eu-ks-5-32gb-2x450gb-gra-ks-stor-16gb-1x500gb-4x4tb-rbx)** (`32GB · Europe`)
+- **[Free 1 GB Linux PC every month, 100 running hours, no card (PC Place)](https://lowendspirit.com/discussion/11856/free-1-gb-linux-pc-every-month-100-running-hours-no-card-pc-place)** (`1 GB`)
+- **[[TRANSFER] OVH KS-6](https://lowendspirit.com/discussion/11857/transfer-ovh-ks-6)** (`128GB DDR4 · Canada`)
+- **[[HostHatch] Transfer 8C 32GB RAM 320GB NVMe 40TB Bandwidth US Chicago](https://lowendspirit.com/discussion/11848/hosthatch-transfer-8c-32gb-ram-320gb-nvme-40tb-bandwidth-us-chicago)** (`$190 · 32GB RAM · US`)
 
 ## Popular Self-Hosted SaaS Alternative Guides
 - [Best Open-Source Alternatives to Notion](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/notion/) — AFFiNE, AppFlowy, SiYuan
