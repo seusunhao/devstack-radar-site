@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://devstack-radar-site.seuedusunhao.workers.dev/sitemap.xml
+Sitemap: https://fossdeals.com/sitemap.xml

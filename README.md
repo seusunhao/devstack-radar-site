@@ -1,16 +1,16 @@
-# DevStack Radar — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
+# FossDeals — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
-> Live Interactive Web Directory: **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-23 11:32 UTC`
+> Live Interactive Web Directory: **[https://fossdeals.com/](https://fossdeals.com/)**  
+> Auto-updated every 6 hours · Last sync: `2026-12-23 12:26 UTC`
 
 ## Interactive Tools & Directories
-- [Trending Open-Source AI Tools & Models](https://devstack-radar-site.seuedusunhao.workers.dev/ai/)
-- [Live LLM API Pricing & Token Cost Calculator](https://devstack-radar-site.seuedusunhao.workers.dev/llm-pricing/)
-- [SaaS Bill Self-Hosting Savings Calculator](https://devstack-radar-site.seuedusunhao.workers.dev/calculator/)
-- [Budget VPS Deals & Always-Free Cloud](https://devstack-radar-site.seuedusunhao.workers.dev/vps/)
-- [Free-for-Dev Developer Free Tiers](https://devstack-radar-site.seuedusunhao.workers.dev/free-tier/)
-- [Open-Source Alternatives to Paid SaaS](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/)
-- [Head-to-Head SaaS & VPS Comparisons](https://devstack-radar-site.seuedusunhao.workers.dev/compare/)
+- [Trending Open-Source AI Tools & Models](https://fossdeals.com/ai/)
+- [Live LLM API Pricing & Token Cost Calculator](https://fossdeals.com/llm-pricing/)
+- [SaaS Bill Self-Hosting Savings Calculator](https://fossdeals.com/calculator/)
+- [Budget VPS Deals & Always-Free Cloud](https://fossdeals.com/vps/)
+- [Free-for-Dev Developer Free Tiers](https://fossdeals.com/free-tier/)
+- [Open-Source Alternatives to Paid SaaS](https://fossdeals.com/alternatives/)
+- [Head-to-Head SaaS & VPS Comparisons](https://fossdeals.com/compare/)
 
 ## Today's Top Open-Source AI Picks
 - **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 327,121) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
@@ -41,16 +41,16 @@
 - **[[HostHatch] Transfer 8C 32GB RAM 320GB NVMe 40TB Bandwidth US Chicago](https://lowendspirit.com/discussion/11848/hosthatch-transfer-8c-32gb-ram-320gb-nvme-40tb-bandwidth-us-chicago)** (`$190 · 32GB RAM · US`)
 
 ## Popular Self-Hosted SaaS Alternative Guides
-- [Best Open-Source Alternatives to Notion](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/notion/) — AFFiNE, AppFlowy, SiYuan
-- [Best Open-Source Alternatives to Vercel & Heroku](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/vercel/) — Coolify, Dokploy, Dokku
-- [Best Open-Source Alternatives to ChatGPT Plus / Team](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/chatgpt-plus/) — Open WebUI, LobeChat, LibreChat
-- [Best Open-Source Alternatives to Zapier & Make](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/zapier/) — n8n, Activepieces, Windmill
-- [Best Open-Source Alternatives to Airtable](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/airtable/) — NocoDB, Teable, Baserow
-- [Best Open-Source Alternatives to Firebase](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/firebase/) — Supabase, PocketBase, Appwrite
-- [Best Open-Source Alternatives to Slack](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/slack/) — Rocket.Chat, Mattermost, Zulip
-- [Best Open-Source Alternatives to Google Analytics (GA4)](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/google-analytics/) — Umami, Plausible Analytics, Matomo
-- [Best Open-Source Alternatives to Datadog & Pingdom](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/datadog/) — Uptime Kuma, Netdata, SigNoz
-- [Best Open-Source Alternatives to Linear & Jira](https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/linear/) — Plane, Huly, OpenProject
+- [Best Open-Source Alternatives to Notion](https://fossdeals.com/alternatives/notion/) — AFFiNE, AppFlowy, SiYuan
+- [Best Open-Source Alternatives to Vercel & Heroku](https://fossdeals.com/alternatives/vercel/) — Coolify, Dokploy, Dokku
+- [Best Open-Source Alternatives to ChatGPT Plus / Team](https://fossdeals.com/alternatives/chatgpt-plus/) — Open WebUI, LobeChat, LibreChat
+- [Best Open-Source Alternatives to Zapier & Make](https://fossdeals.com/alternatives/zapier/) — n8n, Activepieces, Windmill
+- [Best Open-Source Alternatives to Airtable](https://fossdeals.com/alternatives/airtable/) — NocoDB, Teable, Baserow
+- [Best Open-Source Alternatives to Firebase](https://fossdeals.com/alternatives/firebase/) — Supabase, PocketBase, Appwrite
+- [Best Open-Source Alternatives to Slack](https://fossdeals.com/alternatives/slack/) — Rocket.Chat, Mattermost, Zulip
+- [Best Open-Source Alternatives to Google Analytics (GA4)](https://fossdeals.com/alternatives/google-analytics/) — Umami, Plausible Analytics, Matomo
+- [Best Open-Source Alternatives to Datadog & Pingdom](https://fossdeals.com/alternatives/datadog/) — Uptime Kuma, Netdata, SigNoz
+- [Best Open-Source Alternatives to Linear & Jira](https://fossdeals.com/alternatives/linear/) — Plane, Huly, OpenProject
 
 ---
-Explore all pages & calculators at **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**.
+Explore all pages & calculators at **[https://fossdeals.com/](https://fossdeals.com/)**.
