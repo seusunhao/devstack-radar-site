@@ -1,7 +1,7 @@
 # FossDeals — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://fossdeals.com/](https://fossdeals.com/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-23 16:12 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-23 22:12 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://fossdeals.com/ai/)
@@ -13,18 +13,18 @@
 - [Head-to-Head SaaS & VPS Comparisons](https://fossdeals.com/compare/)
 
 ## Today's Top Open-Source AI Picks
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 327,305) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,676) — The agent that grows with you
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 223,368) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 218,691) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,179) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,688) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,686) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,198) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 327,454) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,729) — The agent that grows with you
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 223,451) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 218,820) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,204) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,692) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,703) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,214) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
 
 ## Cheapest Live LLM APIs (per 1M Tokens)
 - `mistralai/mistral-nemo` — Input `$0.029` / Output `$0.030` (131K ctx)
-- `deepseek/deepseek-v4.1-flash-1214` — Input `$0.020` / Output `$0.100` (1048K ctx)
+- `deepseek/deepseek-v4.1-flash-1214` — Input `$0.010` / Output `$0.120` (1048K ctx)
 - `meta-llama/llama-3.1-8b-instruct` — Input `$0.050` / Output `$0.080` (131K ctx)
 - `mistralai/mistral-small-24b-instruct-2501` — Input `$0.050` / Output `$0.080` (32K ctx)
 - `google/gemma-3-4b-it` — Input `$0.050` / Output `$0.100` (131K ctx)
@@ -35,10 +35,10 @@
 ## Fresh Budget VPS Promos
 - **[[BONUS CODE] Get a 1GB VPS for Only $21.99/YEAR from RackNerd, and Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, and MORE!](https://lowendbox.com/blog/bonus-code-get-a-1gb-vps-for-only-21-99-year-from-racknerd-and-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-more/)** (`$21.99/YEAR · 1GB`)
 - **[Christmas Sale | $11.11 VPS | Storage VPS, NVMe VPS, IPv6 only VPS | Discount Coupons](https://lowendspirit.com/discussion/11869/christmas-sale-11-11-vps-storage-vps-nvme-vps-ipv6-only-vps-discount-coupons)** (`$11.11`)
+- **[Cottage | Managed hosting for 135 open-source apps, from $1.50/mo | $5 trial credit, no card](https://lowendspirit.com/discussion/11872/cottage-managed-hosting-for-135-open-source-apps-from-1-50-mo-5-trial-credit-no-card)** (`$1.50/mo`)
 - **[KVM VPS Hosting with Unlimited Bandwidth + 10Gbps Kansas VPS - 20% OFF Recurring](https://lowendspirit.com/discussion/11849/kvm-vps-hosting-with-unlimited-bandwidth-10gbps-kansas-vps-20-off-recurring)**
 - **[MetalVPS US-East Kimsufi KS-1-B Bare Metal Dedicated Server Share!](https://lowendspirit.com/discussion/11850/metalvps-us-east-kimsufi-ks-1-b-bare-metal-dedicated-server-share)** (`32 GB DDR4 · US`)
 - **[OVH servers for transfer [EU] KS-5 32GB 2x450GB GRA | KS-STOR 16GB 1x500GB + 4x4TB RBX](https://lowendspirit.com/discussion/11855/ovh-servers-for-transfer-eu-ks-5-32gb-2x450gb-gra-ks-stor-16gb-1x500gb-4x4tb-rbx)** (`32GB · Europe`)
-- **[Free 1 GB Linux PC every month, 100 running hours, no card (PC Place)](https://lowendspirit.com/discussion/11856/free-1-gb-linux-pc-every-month-100-running-hours-no-card-pc-place)** (`1 GB`)
 
 ## Popular Self-Hosted SaaS Alternative Guides
 - [Best Open-Source Alternatives to Notion](https://fossdeals.com/alternatives/notion/) — AFFiNE, AppFlowy, SiYuan
