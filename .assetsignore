@@ -3,4 +3,3 @@ wrangler.jsonc
 .nojekyll
 .git
 README.md
-worker.js

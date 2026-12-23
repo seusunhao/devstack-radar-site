@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Figma", "url": "https://fossdeals.com/alternatives/figma/", "numberOfItems": 2, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Excalidraw", "url": "https://github.com/excalidraw/excalidraw"}, {"@type": "ListItem", "position": 2, "name": "Penpot", "url": "https://github.com/penpot/penpot"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Figma?", "acceptedAnswer": {"@type": "Answer", "text": "Excalidraw (137,921 GitHub stars) is our top pick: Virtual collaborative whiteboard for hand-drawn architecture diagrams and wireframes. Other strong options in this guide: Penpot."}}, {"@type": "Question", "name": "How much does it cost to self-host a Figma alternative?", "acceptedAnswer": {"@type": "Answer", "text": "The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $15–$45 / editor / mo for Figma. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo."}}, {"@type": "Question", "name": "How do I deploy a Figma alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Excalidraw: Static build / Docker; Penpot: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups."}}, {"@type": "Question", "name": "When should I stay on Figma instead of self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Figma if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Figma", "url": "https://fossdeals.com/alternatives/figma/", "numberOfItems": 2, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Excalidraw", "url": "https://github.com/excalidraw/excalidraw"}, {"@type": "ListItem", "position": 2, "name": "Penpot", "url": "https://github.com/penpot/penpot"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Figma?", "acceptedAnswer": {"@type": "Answer", "text": "Excalidraw is a leading open-source alternative to Figma: Virtual collaborative whiteboard for hand-drawn architecture diagrams and wireframes."}}, {"@type": "Question", "name": "How much does it cost to self-host a Figma alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source alternatives are free; self-hosting typically needs 2–4 GB RAM on a $0-$5/month VPS."}}]}]}</script>
   
   
   
@@ -104,68 +104,6 @@
   </table>
 </div>
 
-
-<div class="section-hd"><h2>Cost Comparison: Figma vs Self-Hosting</h2></div>
-<div class="table-wrap" style="margin-bottom:8px">
-  <table>
-    <thead><tr><th>Scenario</th><th>Figma (SaaS)</th><th>Open-Source Self-Hosted</th></tr></thead>
-    <tbody>
-      
-      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · $15–$45 / editor / mo</td><td>Free &amp; open source (hosting only)</td></tr>
-      
-      <tr><td><strong>Estimated annual cost (1 seat)</strong></td><td>$180–$540/yr (per user/seat, from $15–$45 / editor / mo)</td><td>Hetzner Cloud CAX11 (ARM64) / CX22 (x86): ~$4.10 / mo (≈$49.20/yr, 4 GB RAM)</td></tr>
-      
-      <tr><td><strong>Estimated annual cost (5 seats)</strong></td><td>$900–$2,700/yr</td><td>Same single server: ≈$49.20/yr</td></tr>
-      
-      <tr><td><strong>Estimated 3-year cost (5 seats)</strong></td><td>$2,700–$8,100</td><td>≈$147.60</td></tr>
-      
-      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
-      
-    </tbody>
-  </table>
-</div>
-<p style="color:var(--muted);font-size:12.5px">Estimates use the list prices in our catalog ($15–$45 / editor / mo) and the budget VPS tiers we track. Promotional hosting prices change often — verify the final price on the provider checkout page. Try the <a href="../../calculator/">savings calculator</a> with your own team size.</p>
-
-
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
-  <div class="card">
-    <h3>Deployment & Resource Requirements</h3>
-    <p><strong>Recommended server:</strong> 2–4 GB RAM Linux VPS for a typical Design &amp; Prototyping workload.</p>
-    
-    <p><strong>Excalidraw:</strong> Static build / Docker · MIT · TypeScript</p>
-    
-    <p><strong>Penpot:</strong> Docker Compose · MPL-2.0 · Clojure</p>
-    
-    <p>Plan for automated backups and OS/app updates — self-hosting trades the SaaS bill for a small amount of server maintenance.</p>
-  </div>
-  <div class="card">
-    <h3>Who Should Switch — and Who Should Not</h3>
-    <p>✅ Teams that want to stop paying $15–$45 / editor / mo and keep design &amp; prototyping data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Static build / Docker on a 2–4 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Excalidraw, Penpot).</p>
-    <p>⚠️ Stay on Figma if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>⚠️ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
-  </div>
-</div>
-
-
-<div class="section-hd"><h2>Head-to-Head: Figma vs Each Alternative</h2></div>
-<div class="grid">
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
-    <h3><a href="../../compare/figma-vs-excalidraw/">Figma vs Excalidraw</a></h3>
-    <p>Should you pay $15–$45 / editor / mo for Figma or self-host Excalidraw for free?</p>
-    <div class="card-foot"><span>Save $15–$45 / editor / mo with self-hosted Excalidraw</span><a href="../../compare/figma-vs-excalidraw/">Read →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
-    <h3><a href="../../compare/figma-vs-penpot/">Figma vs Penpot</a></h3>
-    <p>Should you pay $15–$45 / editor / mo for Figma or self-host Penpot for free?</p>
-    <div class="card-foot"><span>Save $15–$45 / editor / mo with self-hosted Penpot</span><a href="../../compare/figma-vs-penpot/">Read →</a></div>
-  </article>
-  
-</div>
-
-
 <section class="aff-box">
   <h2 style="margin:0 0 8px;font-size:18px">Self-Host Excalidraw for Under $5/month</h2>
   <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Most alternatives to Figma run smoothly on a <strong>2–4 GB RAM</strong> Linux VPS — costing less than a single monthly SaaS seat.</p>
@@ -200,84 +138,22 @@
 
 <section class="card" style="margin-top:24px">
   <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
-  
   <div class="faq-item">
-    <h4>What is the best open-source alternative to Figma?</h4>
-    <p>Excalidraw (137,921 GitHub stars) is our top pick: Virtual collaborative whiteboard for hand-drawn architecture diagrams and wireframes. Other strong options in this guide: Penpot.</p>
+    <h4>What is the most popular open-source alternative to Figma?</h4>
+    <p>Excalidraw (excalidraw/excalidraw) is one of the leading open-source replacements for Figma, offering Virtual collaborative whiteboard for hand-drawn architecture diagrams and wireframes.</p>
   </div>
-  
   <div class="faq-item">
     <h4>How much does it cost to self-host a Figma alternative?</h4>
-    <p>The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $15–$45 / editor / mo for Figma. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo.</p>
+    <p>The software itself is free and open source. You only pay for hosting — typically $0 on Oracle Always Free or $2–$5/month on a 2–4 GB RAM KVM VPS.</p>
   </div>
-  
-  <div class="faq-item">
-    <h4>How do I deploy a Figma alternative?</h4>
-    <p>Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Excalidraw: Static build / Docker; Penpot: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups.</p>
-  </div>
-  
-  <div class="faq-item">
-    <h4>When should I stay on Figma instead of self-hosting?</h4>
-    <p>Stay on Figma if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance.</p>
-  </div>
-  
 </section>
-
-
-<div class="section-hd"><h2>Related Open-Source Alternative Guides</h2></div>
-<div class="grid">
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Newsletters &amp; Email</span>
-    <h3><a href="../../alternatives/mailchimp/">Best Open-Source Alternatives to Mailchimp &amp; ConvertKit</a></h3>
-    <p>Pair a self-hosted newsletter manager with Amazon SES or Postmark to cut email costs by 90%.</p>
-    <div class="card-foot"><span>Replaces $20–$100+ / mo as list grows</span><a href="../../alternatives/mailchimp/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Password Managers</span>
-    <h3><a href="../../alternatives/1password/">Best Open-Source Alternatives to 1Password &amp; LastPass</a></h3>
-    <p>Sync encrypted passwords, passkeys, and 2FA codes across all devices on your own tiny VPS.</p>
-    <div class="card-foot"><span>Replaces $3–$8 / user / mo</span><a href="../../alternatives/1password/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Scheduling</span>
-    <h3><a href="../../alternatives/calendly/">Best Open-Source Alternatives to Calendly</a></h3>
-    <p>Embed white-label booking links, payment-gated calls, and team round-robin scheduling on your own domain.</p>
-    <div class="card-foot"><span>Replaces $12–$20 / seat / mo</span><a href="../../alternatives/calendly/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Media &amp; Cloud Storage</span>
-    <h3><a href="../../alternatives/google-photos/">Best Open-Source Alternatives to Google Photos &amp; iCloud</a></h3>
-    <p>Back up mobile photos automatically with on-server AI face/object search and zero monthly storage rent.</p>
-    <div class="card-foot"><span>Replaces $3–$10+ / mo storage tiers</span><a href="../../alternatives/google-photos/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Docs &amp; Knowledge Base</span>
-    <h3><a href="../../alternatives/notion/">Best Open-Source Alternatives to Notion</a></h3>
-    <p>Keep full ownership of your team wiki, docs, and databases with fast, privacy-first open-source Notion alternatives you can self-host on a $4 VPS.</p>
-    <div class="card-foot"><span>Replaces $10–$20 / user / mo</span><a href="../../alternatives/notion/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">PaaS &amp; Deployment</span>
-    <h3><a href="../../alternatives/vercel/">Best Open-Source Alternatives to Vercel &amp; Heroku</a></h3>
-    <p>Deploy Next.js, Docker apps, and Postgres databases on your own $4 Hetzner or RackNerd server with zero seat fees or surprise bandwidth bills.</p>
-    <div class="card-foot"><span>Replaces $20+ / user / mo + bandwidth overages</span><a href="../../alternatives/vercel/">Compare →</a></div>
-  </article>
-  
-</div>
-
 
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-23 15:26 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-23 16:12 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>

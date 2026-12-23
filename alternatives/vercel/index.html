@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Vercel & Heroku (Self-Hosted PaaS)", "url": "https://fossdeals.com/alternatives/vercel/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Coolify", "url": "https://github.com/coollabsio/coolify"}, {"@type": "ListItem", "position": 2, "name": "Dokploy", "url": "https://github.com/Dokploy/dokploy"}, {"@type": "ListItem", "position": 3, "name": "Dokku", "url": "https://github.com/dokku/dokku"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Vercel & Heroku?", "acceptedAnswer": {"@type": "Answer", "text": "Coolify (68,602 GitHub stars) is our top pick: Self-hostable Heroku/Netlify/Vercel replacement with one-click databases, Git push deploys, and free SSL. Other strong options in this guide: Dokploy, Dokku."}}, {"@type": "Question", "name": "How much does it cost to self-host a Vercel & Heroku alternative?", "acceptedAnswer": {"@type": "Answer", "text": "The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $20+ / user / mo + bandwidth overages for Vercel & Heroku. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo."}}, {"@type": "Question", "name": "How do I deploy a Vercel & Heroku alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Coolify: 1-line Linux install script; Dokploy: 1-line Linux install script; Dokku: apt / Ubuntu package. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups."}}, {"@type": "Question", "name": "When should I stay on Vercel & Heroku instead of self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Vercel & Heroku if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Vercel & Heroku (Self-Hosted PaaS)", "url": "https://fossdeals.com/alternatives/vercel/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Coolify", "url": "https://github.com/coollabsio/coolify"}, {"@type": "ListItem", "position": 2, "name": "Dokploy", "url": "https://github.com/Dokploy/dokploy"}, {"@type": "ListItem", "position": 3, "name": "Dokku", "url": "https://github.com/dokku/dokku"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Vercel & Heroku?", "acceptedAnswer": {"@type": "Answer", "text": "Coolify is a leading open-source alternative to Vercel & Heroku: Self-hostable Heroku/Netlify/Vercel replacement with one-click databases, Git push deploys, and free SSL."}}, {"@type": "Question", "name": "How much does it cost to self-host a Vercel & Heroku alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source alternatives are free; self-hosting typically needs 2–4 GB RAM on a $0-$5/month VPS."}}]}]}</script>
   
   
   
@@ -118,70 +118,6 @@
   </table>
 </div>
 
-
-<div class="section-hd"><h2>Cost Comparison: Vercel &amp; Heroku vs Self-Hosting</h2></div>
-<div class="table-wrap" style="margin-bottom:8px">
-  <table>
-    <thead><tr><th>Scenario</th><th>Vercel &amp; Heroku (SaaS)</th><th>Open-Source Self-Hosted</th></tr></thead>
-    <tbody>
-      
-      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · $20+ / user / mo + bandwidth overages</td><td>Free &amp; open source (hosting only)</td></tr>
-      
-      <tr><td><strong>Estimated annual cost (1 seat)</strong></td><td>$240/yr (per user/seat, from $20+ / user / mo + bandwidth overages)</td><td>Hetzner Cloud CAX11 (ARM64) / CX22 (x86): ~$4.10 / mo (≈$49.20/yr, 4 GB RAM)</td></tr>
-      
-      <tr><td><strong>Estimated annual cost (5 seats)</strong></td><td>$1,200/yr</td><td>Same single server: ≈$49.20/yr</td></tr>
-      
-      <tr><td><strong>Estimated 3-year cost (5 seats)</strong></td><td>$3,600</td><td>≈$147.60</td></tr>
-      
-      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
-      
-    </tbody>
-  </table>
-</div>
-<p style="color:var(--muted);font-size:12.5px">Estimates use the list prices in our catalog ($20+ / user / mo + bandwidth overages) and the budget VPS tiers we track. Promotional hosting prices change often — verify the final price on the provider checkout page. Try the <a href="../../calculator/">savings calculator</a> with your own team size.</p>
-
-
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
-  <div class="card">
-    <h3>Deployment & Resource Requirements</h3>
-    <p><strong>Recommended server:</strong> 2–4 GB RAM Linux VPS for a typical PaaS &amp; Deployment workload.</p>
-    
-    <p><strong>Coolify:</strong> 1-line Linux install script · Apache-2.0 · PHP</p>
-    
-    <p><strong>Dokploy:</strong> 1-line Linux install script · Custom · TypeScript</p>
-    
-    <p><strong>Dokku:</strong> apt / Ubuntu package · MIT · Go</p>
-    
-    <p>Plan for automated backups and OS/app updates — self-hosting trades the SaaS bill for a small amount of server maintenance.</p>
-  </div>
-  <div class="card">
-    <h3>Who Should Switch — and Who Should Not</h3>
-    <p>✅ Teams that want to stop paying $20+ / user / mo + bandwidth overages and keep paas &amp; deployment data on their own server.</p><p>✅ Indie hackers and small teams comfortable running 1-line Linux install script on a 2–4 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Coolify, Dokploy, Dokku).</p>
-    <p>⚠️ Stay on Vercel &amp; Heroku if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>⚠️ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
-  </div>
-</div>
-
-
-<div class="section-hd"><h2>Head-to-Head: Vercel &amp; Heroku vs Each Alternative</h2></div>
-<div class="grid">
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
-    <h3><a href="../../compare/vercel-vs-coolify/">Vercel &amp; Heroku vs Coolify</a></h3>
-    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Coolify for free?</p>
-    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Coolify</span><a href="../../compare/vercel-vs-coolify/">Read →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
-    <h3><a href="../../compare/vercel-vs-dokploy/">Vercel &amp; Heroku vs Dokploy</a></h3>
-    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Dokploy for free?</p>
-    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Dokploy</span><a href="../../compare/vercel-vs-dokploy/">Read →</a></div>
-  </article>
-  
-</div>
-
-
 <section class="aff-box">
   <h2 style="margin:0 0 8px;font-size:18px">Self-Host Coolify for Under $5/month</h2>
   <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Most alternatives to Vercel &amp; Heroku run smoothly on a <strong>2–4 GB RAM</strong> Linux VPS — costing less than a single monthly SaaS seat.</p>
@@ -216,84 +152,22 @@
 
 <section class="card" style="margin-top:24px">
   <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
-  
   <div class="faq-item">
-    <h4>What is the best open-source alternative to Vercel &amp; Heroku?</h4>
-    <p>Coolify (68,602 GitHub stars) is our top pick: Self-hostable Heroku/Netlify/Vercel replacement with one-click databases, Git push deploys, and free SSL. Other strong options in this guide: Dokploy, Dokku.</p>
+    <h4>What is the most popular open-source alternative to Vercel &amp; Heroku?</h4>
+    <p>Coolify (coollabsio/coolify) is one of the leading open-source replacements for Vercel &amp; Heroku, offering Self-hostable Heroku/Netlify/Vercel replacement with one-click databases, Git push deploys, and free SSL.</p>
   </div>
-  
   <div class="faq-item">
     <h4>How much does it cost to self-host a Vercel &amp; Heroku alternative?</h4>
-    <p>The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo.</p>
+    <p>The software itself is free and open source. You only pay for hosting — typically $0 on Oracle Always Free or $2–$5/month on a 2–4 GB RAM KVM VPS.</p>
   </div>
-  
-  <div class="faq-item">
-    <h4>How do I deploy a Vercel &amp; Heroku alternative?</h4>
-    <p>Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Coolify: 1-line Linux install script; Dokploy: 1-line Linux install script; Dokku: apt / Ubuntu package. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups.</p>
-  </div>
-  
-  <div class="faq-item">
-    <h4>When should I stay on Vercel &amp; Heroku instead of self-hosting?</h4>
-    <p>Stay on Vercel &amp; Heroku if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance.</p>
-  </div>
-  
 </section>
-
-
-<div class="section-hd"><h2>Related Open-Source Alternative Guides</h2></div>
-<div class="grid">
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">AI Chat &amp; LLM UI</span>
-    <h3><a href="../../alternatives/chatgpt-plus/">Best Open-Source Alternatives to ChatGPT Plus / Team</a></h3>
-    <p>Switch to pay-as-you-go API keys (DeepSeek, Gemini, Claude, OpenAI) or local Ollama models inside a self-hosted web UI shared with your whole team.</p>
-    <div class="card-foot"><span>Replaces $20–$30 / user / mo</span><a href="../../alternatives/chatgpt-plus/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Workflow Automation</span>
-    <h3><a href="../../alternatives/zapier/">Best Open-Source Alternatives to Zapier &amp; Make</a></h3>
-    <p>Run thousands of automated webhooks, AI agent pipelines, and SaaS integrations without paying per-task overages.</p>
-    <div class="card-foot"><span>Replaces $29–$99+ / mo per task tier</span><a href="../../alternatives/zapier/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">No-Code Database</span>
-    <h3><a href="../../alternatives/airtable/">Best Open-Source Alternatives to Airtable</a></h3>
-    <p>Turn any PostgreSQL or SQLite database into a collaborative spreadsheet-database with unlimited rows and API calls.</p>
-    <div class="card-foot"><span>Replaces $20–$45 / seat / mo</span><a href="../../alternatives/airtable/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Backend-as-a-Service</span>
-    <h3><a href="../../alternatives/firebase/">Best Open-Source Alternatives to Firebase</a></h3>
-    <p>Get authentication, real-time databases, file storage, and edge functions without proprietary NoSQL vendor lock-in.</p>
-    <div class="card-foot"><span>Replaces Usage-based (vendor lock-in)</span><a href="../../alternatives/firebase/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Team Chat</span>
-    <h3><a href="../../alternatives/slack/">Best Open-Source Alternatives to Slack</a></h3>
-    <p>Never lose searchable team message history behind a 90-day paywall with secure self-hosted team chat.</p>
-    <div class="card-foot"><span>Replaces $8.75–$15 / user / mo</span><a href="../../alternatives/slack/">Compare →</a></div>
-  </article>
-  
-  <article class="card">
-    <span class="pill purple" style="width:fit-content">Web Analytics</span>
-    <h3><a href="../../alternatives/google-analytics/">Best Open-Source Alternatives to Google Analytics (GA4)</a></h3>
-    <p>Lightweight (&lt;2 KB) GDPR-compliant analytics scripts with zero cookie banners and clean single-page dashboards.</p>
-    <div class="card-foot"><span>Replaces Free (cookie banners &amp; data sharing)</span><a href="../../alternatives/google-analytics/">Compare →</a></div>
-  </article>
-  
-</div>
-
 
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-23 15:26 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-23 16:12 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>
