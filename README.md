@@ -1,7 +1,7 @@
 # DevStack Radar — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://devstack-radar-site.seuedusunhao.workers.dev/](https://devstack-radar-site.seuedusunhao.workers.dev/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-23 04:11 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-23 10:12 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://devstack-radar-site.seuedusunhao.workers.dev/ai/)
@@ -13,24 +13,24 @@
 - [Head-to-Head SaaS & VPS Comparisons](https://devstack-radar-site.seuedusunhao.workers.dev/compare/)
 
 ## Today's Top Open-Source AI Picks
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 326,978) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,548) — The agent that grows with you
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 223,175) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 218,417) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,105) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,682) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,596) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,174) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 327,121) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 275,601) — The agent that grows with you
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 223,257) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 218,550) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,138) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,679) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 180,637) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,178) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
 
 ## Cheapest Live LLM APIs (per 1M Tokens)
 - `mistralai/mistral-nemo` — Input `$0.029` / Output `$0.030` (131K ctx)
 - `google/gemma-3-4b-it` — Input `$0.040` / Output `$0.050` (131K ctx)
 - `meta-llama/llama-3.1-8b-instruct` — Input `$0.050` / Output `$0.080` (131K ctx)
 - `mistralai/mistral-small-24b-instruct-2501` — Input `$0.050` / Output `$0.080` (32K ctx)
+- `deepseek/deepseek-v4.1-flash-1214` — Input `$0.019` / Output `$0.130` (1048K ctx)
 - `qwen/qwen3.7-flash` — Input `$0.030` / Output `$0.130` (1000K ctx)
 - `openai/gpt-oss-20b` — Input `$0.030` / Output `$0.130` (131K ctx)
 - `mistralai/mistral-5-nano` — Input `$0.042` / Output `$0.120` (1048K ctx)
-- `qwen/qwen4-35b-a3b` — Input `$0.020` / Output `$0.150` (1048K ctx)
 
 ## Fresh Budget VPS Promos
 - **[KVM VPS Hosting with Unlimited Bandwidth + 10Gbps Kansas VPS - 20% OFF Recurring](https://lowendspirit.com/discussion/11849/kvm-vps-hosting-with-unlimited-bandwidth-10gbps-kansas-vps-20-off-recurring)**
