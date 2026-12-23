@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ChatGPT Plus / Team vs Open WebUI: which one is better in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Choose ChatGPT Plus / Team if you want zero server maintenance and have budget for $20–$30 / user / mo. Choose Open WebUI (open-webui/open-webui) if you want 100% data ownership, zero per-seat pricing, and can run Single Docker container on a 1–2 GB RAM (API mode) VPS."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Open WebUI really free compared to ChatGPT Plus / Team?", "acceptedAnswer": {"@type": "Answer", "text": "Open WebUI is free and open source (Custom); you only pay for hosting. A 1–2 GB RAM (API mode) VPS typically costs $0 on an always-free tier or roughly $2–$5/month, versus $20–$30 / user / mo for ChatGPT Plus / Team."}}, {"@type": "Question", "name": "How hard is it to self-host Open WebUI?", "acceptedAnswer": {"@type": "Answer", "text": "Open WebUI deploys via Single Docker container on a 1–2 GB RAM (API mode) Linux VPS. You are responsible for backups, updates, and uptime — the main trade-off versus managed SaaS."}}, {"@type": "Question", "name": "Who should stay on ChatGPT Plus / Team instead of switching to Open WebUI?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on ChatGPT Plus / Team if you need vendor support or an SLA, or if nobody on your team can maintain a server. Switch to Open WebUI if per-seat pricing ($20–$30 / user / mo) or data ownership is the bigger pain."}}]}</script>
   
   
   
@@ -86,7 +86,7 @@
       <tr>
         <td><strong>GitHub Traction</strong></td>
         <td>Closed Source</td>
-        <td>161,714 stars</td>
+        <td>161,824 stars</td>
       </tr>
       
       <tr>
@@ -105,6 +105,61 @@
   </table>
 </div>
 
+
+<div class="section-hd"><h2>Cost Breakdown</h2></div>
+<div class="table-wrap" style="margin-bottom:8px">
+  <table>
+    <thead><tr><th>Scenario</th><th>ChatGPT Plus / Team</th><th>Open WebUI</th></tr></thead>
+    <tbody>
+      
+      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · $20–$30 / user / mo</td><td>Free &amp; open source (hosting only)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost (1 seat)</strong></td><td>$240–$360/yr (per user/seat, from $20–$30 / user / mo)</td><td>RackNerd Annual Promo KVM VPS: $11–$25 / yr (≈$18/yr, 1–2.5 GB RAM)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost (5 seats)</strong></td><td>$1,200–$1,800/yr</td><td>Same single server: ≈$18/yr</td></tr>
+      
+      <tr><td><strong>Estimated 3-year cost (5 seats)</strong></td><td>$3,600–$5,400</td><td>≈$54</td></tr>
+      
+      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+<p style="color:var(--muted);font-size:12.5px">Estimates use catalog list prices and the budget VPS tiers we track; promotional prices change often, so verify the final price at checkout.</p>
+
+
+
+<div class="section-hd"><h2>Deployment & Requirements</h2></div>
+<div class="table-wrap" style="margin-bottom:24px">
+  <table>
+    <tbody>
+      
+      <tr><td><strong>Recommended server</strong></td><td>1–2 GB RAM (API mode) Linux VPS for a typical AI Chat &amp; LLM UI workload</td></tr>
+      
+      <tr><td><strong>Open WebUI deployment</strong></td><td>Single Docker container</td></tr>
+      
+      <tr><td><strong>License / stack</strong></td><td>Custom · Svelte</td></tr>
+      
+      <tr><td><strong>Project activity</strong></td><td>161,824 GitHub stars · last push 2026-12-23</td></tr>
+      
+      <tr><td><strong>You operate</strong></td><td>Backups, security updates, and uptime for your own server</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
+  <div class="card">
+    <h3>Choose ChatGPT Plus / Team if…</h3>
+    <p>✅ Stay on ChatGPT Plus / Team if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>✅ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
+  </div>
+  <div class="card">
+    <h3>Choose Open WebUI if…</h3>
+    <p>✅ Teams that want to stop paying $20–$30 / user / mo and keep ai chat &amp; llm ui data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Single Docker container on a 1–2 GB RAM (API mode) VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Open WebUI, LobeChat, LibreChat).</p>
+  </div>
+</div>
+
 <div class="card" style="margin-bottom:22px">
   <h2 style="margin:0 0 8px;font-size:18px">Bottom Line: Which Should You Choose?</h2>
   <p>Choose ChatGPT Plus / Team if you want zero server maintenance and have budget for $20–$30 / user / mo. Choose Open WebUI (open-webui/open-webui) if you want 100% data ownership, zero per-seat pricing, and can run Single Docker container on a 1–2 GB RAM (API mode) VPS.</p>
@@ -112,8 +167,32 @@
     
     <a class="btn" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener noreferrer">Explore Open WebUI on GitHub →</a>
     <a class="btn btn-ghost" href="../../calculator/">Estimate Annual Savings →</a>
+    <a class="btn btn-ghost" href="../../alternatives/chatgpt-plus/">All ChatGPT Plus / Team Alternatives →</a>
+    <a class="btn btn-ghost" href="../../tools/open-webui/">Self-Host Open WebUI Guide →</a>
   </div>
 </div>
+
+
+<section class="card" style="margin-bottom:22px">
+  <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
+  
+  <div class="faq-item">
+    <h4>Is Open WebUI really free compared to ChatGPT Plus / Team?</h4>
+    <p>Open WebUI is free and open source (Custom); you only pay for hosting. A 1–2 GB RAM (API mode) VPS typically costs $0 on an always-free tier or roughly $2–$5/month, versus $20–$30 / user / mo for ChatGPT Plus / Team.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>How hard is it to self-host Open WebUI?</h4>
+    <p>Open WebUI deploys via Single Docker container on a 1–2 GB RAM (API mode) Linux VPS. You are responsible for backups, updates, and uptime — the main trade-off versus managed SaaS.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>Who should stay on ChatGPT Plus / Team instead of switching to Open WebUI?</h4>
+    <p>Stay on ChatGPT Plus / Team if you need vendor support or an SLA, or if nobody on your team can maintain a server. Switch to Open WebUI if per-seat pricing ($20–$30 / user / mo) or data ownership is the bigger pain.</p>
+  </div>
+  
+</section>
+
 
 
 <section class="aff-box">
@@ -145,12 +224,61 @@
 </section>
 
 
+
+<div class="section-hd"><h2>Related Comparisons</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/chatgpt-plus-vs-lobechat/">ChatGPT Plus / Team vs LobeChat</a></h3>
+    <p>Should you pay $20–$30 / user / mo for ChatGPT Plus / Team or self-host LobeChat for free?</p>
+    <div class="card-foot"><span>Save $20–$30 / user / mo with self-hosted LobeChat</span><a href="../../compare/chatgpt-plus-vs-lobechat/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/notion-vs-affine/">Notion vs AFFiNE</a></h3>
+    <p>Should you pay $10–$20 / user / mo for Notion or self-host AFFiNE for free?</p>
+    <div class="card-foot"><span>Save $10–$20 / user / mo with self-hosted AFFiNE</span><a href="../../compare/notion-vs-affine/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/notion-vs-appflowy/">Notion vs AppFlowy</a></h3>
+    <p>Should you pay $10–$20 / user / mo for Notion or self-host AppFlowy for free?</p>
+    <div class="card-foot"><span>Save $10–$20 / user / mo with self-hosted AppFlowy</span><a href="../../compare/notion-vs-appflowy/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/vercel-vs-coolify/">Vercel &amp; Heroku vs Coolify</a></h3>
+    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Coolify for free?</p>
+    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Coolify</span><a href="../../compare/vercel-vs-coolify/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/vercel-vs-dokploy/">Vercel &amp; Heroku vs Dokploy</a></h3>
+    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Dokploy for free?</p>
+    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Dokploy</span><a href="../../compare/vercel-vs-dokploy/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/zapier-vs-n8n/">Zapier &amp; Make vs n8n</a></h3>
+    <p>Should you pay $29–$99+ / mo per task tier for Zapier &amp; Make or self-host n8n for free?</p>
+    <div class="card-foot"><span>Save $29–$99+ / mo per task tier with self-hosted n8n</span><a href="../../compare/zapier-vs-n8n/">Read →</a></div>
+  </article>
+  
+</div>
+
+
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 10:12 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 11:32 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>

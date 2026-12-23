@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Privacy-First Alternatives to Google Analytics", "url": "https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/google-analytics/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Umami", "url": "https://github.com/umami-software/umami"}, {"@type": "ListItem", "position": 2, "name": "Plausible Analytics", "url": "https://github.com/plausible/analytics"}, {"@type": "ListItem", "position": 3, "name": "Matomo", "url": "https://github.com/matomo-org/matomo"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Google Analytics (GA4)?", "acceptedAnswer": {"@type": "Answer", "text": "Umami is a leading open-source alternative to Google Analytics (GA4): Simple, fast, privacy-focused web analytics backed by PostgreSQL — ideal for indie sites."}}, {"@type": "Question", "name": "How much does it cost to self-host a Google Analytics (GA4) alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source alternatives are free; self-hosting typically needs 512 MB – 2 GB RAM on a $0-$5/month VPS."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Privacy-First Alternatives to Google Analytics", "url": "https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/google-analytics/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Umami", "url": "https://github.com/umami-software/umami"}, {"@type": "ListItem", "position": 2, "name": "Plausible Analytics", "url": "https://github.com/plausible/analytics"}, {"@type": "ListItem", "position": 3, "name": "Matomo", "url": "https://github.com/matomo-org/matomo"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Google Analytics (GA4)?", "acceptedAnswer": {"@type": "Answer", "text": "Umami (40,969 GitHub stars) is our top pick: Simple, fast, privacy-focused web analytics backed by PostgreSQL — ideal for indie sites. Other strong options in this guide: Plausible Analytics, Matomo."}}, {"@type": "Question", "name": "How much does it cost to self-host a Google Analytics (GA4) alternative?", "acceptedAnswer": {"@type": "Answer", "text": "The software is free and open source; you only pay for hosting. A 512 MB – 2 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus Free (cookie banners & data sharing) for Google Analytics (GA4). A suitable tracked option is RackNerd (Annual Promo KVM VPS) at $11–$25 / yr."}}, {"@type": "Question", "name": "How do I deploy a Google Analytics (GA4) alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Provision a 512 MB – 2 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Umami: Docker / Vercel + Neon; Plausible Analytics: Docker Compose; Matomo: Docker / LAMP. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups."}}, {"@type": "Question", "name": "When should I stay on Google Analytics (GA4) instead of self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Google Analytics (GA4) if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance."}}]}]}</script>
   
   
   
@@ -122,6 +122,66 @@
   </table>
 </div>
 
+
+<div class="section-hd"><h2>Cost Comparison: Google Analytics (GA4) vs Self-Hosting</h2></div>
+<div class="table-wrap" style="margin-bottom:8px">
+  <table>
+    <thead><tr><th>Scenario</th><th>Google Analytics (GA4) (SaaS)</th><th>Open-Source Self-Hosted</th></tr></thead>
+    <tbody>
+      
+      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · Free (cookie banners &amp; data sharing)</td><td>Free &amp; open source (hosting only)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost</strong></td><td>Free (cookie banners &amp; data sharing)</td><td>RackNerd Annual Promo KVM VPS: $11–$25 / yr (≈$18/yr, 1–2.5 GB RAM)</td></tr>
+      
+      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+<p style="color:var(--muted);font-size:12.5px">Estimates use the list prices in our catalog (Free (cookie banners &amp; data sharing)) and the budget VPS tiers we track. Promotional hosting prices change often — verify the final price on the provider checkout page. Try the <a href="../../calculator/">savings calculator</a> with your own team size.</p>
+
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
+  <div class="card">
+    <h3>Deployment & Resource Requirements</h3>
+    <p><strong>Recommended server:</strong> 512 MB – 2 GB RAM Linux VPS for a typical Web Analytics workload.</p>
+    
+    <p><strong>Umami:</strong> Docker / Vercel + Neon · MIT · TypeScript</p>
+    
+    <p><strong>Plausible Analytics:</strong> Docker Compose · AGPL-3.0 · Elixir</p>
+    
+    <p><strong>Matomo:</strong> Docker / LAMP · GPL-3.0 · PHP</p>
+    
+    <p>Plan for automated backups and OS/app updates — self-hosting trades the SaaS bill for a small amount of server maintenance.</p>
+  </div>
+  <div class="card">
+    <h3>Who Should Switch — and Who Should Not</h3>
+    <p>✅ Teams that want to stop paying Free (cookie banners &amp; data sharing) and keep web analytics data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Docker / Vercel + Neon on a 512 MB – 2 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Umami, Plausible Analytics, Matomo).</p>
+    <p>⚠️ Stay on Google Analytics (GA4) if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>⚠️ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
+  </div>
+</div>
+
+
+<div class="section-hd"><h2>Head-to-Head: Google Analytics (GA4) vs Each Alternative</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/google-analytics-vs-umami/">Google Analytics (GA4) vs Umami</a></h3>
+    <p>Should you pay Free (cookie banners &amp; data sharing) for Google Analytics (GA4) or self-host Umami for free?</p>
+    <div class="card-foot"><span>Save Free (cookie banners &amp; data sharing) with self-hosted Umami</span><a href="../../compare/google-analytics-vs-umami/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/google-analytics-vs-plausible-analytics/">Google Analytics (GA4) vs Plausible Analytics</a></h3>
+    <p>Should you pay Free (cookie banners &amp; data sharing) for Google Analytics (GA4) or self-host Plausible Analytics for free?</p>
+    <div class="card-foot"><span>Save Free (cookie banners &amp; data sharing) with self-hosted Plausible Analytics</span><a href="../../compare/google-analytics-vs-plausible-analytics/">Read →</a></div>
+  </article>
+  
+</div>
+
+
 <section class="aff-box">
   <h2 style="margin:0 0 8px;font-size:18px">Self-Host Umami for Under $5/month</h2>
   <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Most alternatives to Google Analytics (GA4) run smoothly on a <strong>512 MB – 2 GB RAM</strong> Linux VPS — costing less than a single monthly SaaS seat.</p>
@@ -156,22 +216,84 @@
 
 <section class="card" style="margin-top:24px">
   <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
+  
   <div class="faq-item">
-    <h4>What is the most popular open-source alternative to Google Analytics (GA4)?</h4>
-    <p>Umami (umami-software/umami) is one of the leading open-source replacements for Google Analytics (GA4), offering Simple, fast, privacy-focused web analytics backed by PostgreSQL — ideal for indie sites.</p>
+    <h4>What is the best open-source alternative to Google Analytics (GA4)?</h4>
+    <p>Umami (40,969 GitHub stars) is our top pick: Simple, fast, privacy-focused web analytics backed by PostgreSQL — ideal for indie sites. Other strong options in this guide: Plausible Analytics, Matomo.</p>
   </div>
+  
   <div class="faq-item">
     <h4>How much does it cost to self-host a Google Analytics (GA4) alternative?</h4>
-    <p>The software itself is free and open source. You only pay for hosting — typically $0 on Oracle Always Free or $2–$5/month on a 512 MB – 2 GB RAM KVM VPS.</p>
+    <p>The software is free and open source; you only pay for hosting. A 512 MB – 2 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus Free (cookie banners &amp; data sharing) for Google Analytics (GA4). A suitable tracked option is RackNerd (Annual Promo KVM VPS) at $11–$25 / yr.</p>
   </div>
+  
+  <div class="faq-item">
+    <h4>How do I deploy a Google Analytics (GA4) alternative?</h4>
+    <p>Provision a 512 MB – 2 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Umami: Docker / Vercel + Neon; Plausible Analytics: Docker Compose; Matomo: Docker / LAMP. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>When should I stay on Google Analytics (GA4) instead of self-hosting?</h4>
+    <p>Stay on Google Analytics (GA4) if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance.</p>
+  </div>
+  
 </section>
+
+
+<div class="section-hd"><h2>Related Open-Source Alternative Guides</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Monitoring &amp; Uptime</span>
+    <h3><a href="../../alternatives/datadog/">Best Open-Source Alternatives to Datadog &amp; Pingdom</a></h3>
+    <p>Monitor websites, APIs, Docker containers, and OpenTelemetry traces on a tiny budget VPS.</p>
+    <div class="card-foot"><span>Replaces $15–$50+ / host / mo</span><a href="../../alternatives/datadog/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Project Management</span>
+    <h3><a href="../../alternatives/linear/">Best Open-Source Alternatives to Linear &amp; Jira</a></h3>
+    <p>Track sprints, issues, cycles, and roadmaps with modern UIs you control completely.</p>
+    <div class="card-foot"><span>Replaces $8–$16 / user / mo</span><a href="../../alternatives/linear/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Design &amp; Prototyping</span>
+    <h3><a href="../../alternatives/figma/">Best Open-Source Alternatives to Figma</a></h3>
+    <p>Design UI mockups, wireframes, and SVG assets with open standards and zero per-seat pricing.</p>
+    <div class="card-foot"><span>Replaces $15–$45 / editor / mo</span><a href="../../alternatives/figma/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Newsletters &amp; Email</span>
+    <h3><a href="../../alternatives/mailchimp/">Best Open-Source Alternatives to Mailchimp &amp; ConvertKit</a></h3>
+    <p>Pair a self-hosted newsletter manager with Amazon SES or Postmark to cut email costs by 90%.</p>
+    <div class="card-foot"><span>Replaces $20–$100+ / mo as list grows</span><a href="../../alternatives/mailchimp/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Password Managers</span>
+    <h3><a href="../../alternatives/1password/">Best Open-Source Alternatives to 1Password &amp; LastPass</a></h3>
+    <p>Sync encrypted passwords, passkeys, and 2FA codes across all devices on your own tiny VPS.</p>
+    <div class="card-foot"><span>Replaces $3–$8 / user / mo</span><a href="../../alternatives/1password/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Scheduling</span>
+    <h3><a href="../../alternatives/calendly/">Best Open-Source Alternatives to Calendly</a></h3>
+    <p>Embed white-label booking links, payment-gated calls, and team round-robin scheduling on your own domain.</p>
+    <div class="card-foot"><span>Replaces $12–$20 / seat / mo</span><a href="../../alternatives/calendly/">Compare →</a></div>
+  </article>
+  
+</div>
+
 
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 10:12 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 11:32 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>

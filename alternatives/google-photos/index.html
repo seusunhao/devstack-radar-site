@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Google Photos", "url": "https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/google-photos/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Immich", "url": "https://github.com/immich-app/immich"}, {"@type": "ListItem", "position": 2, "name": "PhotoPrism", "url": "https://github.com/photoprism/photoprism"}, {"@type": "ListItem", "position": 3, "name": "Nextcloud", "url": "https://github.com/nextcloud/server"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Google Photos & iCloud?", "acceptedAnswer": {"@type": "Answer", "text": "Immich is a leading open-source alternative to Google Photos & iCloud: Fast, polished Google Photos replacement with mobile auto-backup, timeline scrubbing, and smart search."}}, {"@type": "Question", "name": "How much does it cost to self-host a Google Photos & iCloud alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source alternatives are free; self-hosting typically needs 2–4 GB RAM on a $0-$5/month VPS."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Google Photos", "url": "https://devstack-radar-site.seuedusunhao.workers.dev/alternatives/google-photos/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Immich", "url": "https://github.com/immich-app/immich"}, {"@type": "ListItem", "position": 2, "name": "PhotoPrism", "url": "https://github.com/photoprism/photoprism"}, {"@type": "ListItem", "position": 3, "name": "Nextcloud", "url": "https://github.com/nextcloud/server"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Google Photos & iCloud?", "acceptedAnswer": {"@type": "Answer", "text": "Immich (123,570 GitHub stars) is our top pick: Fast, polished Google Photos replacement with mobile auto-backup, timeline scrubbing, and smart search. Other strong options in this guide: PhotoPrism, Nextcloud."}}, {"@type": "Question", "name": "How much does it cost to self-host a Google Photos & iCloud alternative?", "acceptedAnswer": {"@type": "Answer", "text": "The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $3–$10+ / mo storage tiers for Google Photos & iCloud. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo."}}, {"@type": "Question", "name": "How do I deploy a Google Photos & iCloud alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Immich: Docker Compose; PhotoPrism: Docker Compose; Nextcloud: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups."}}, {"@type": "Question", "name": "When should I stay on Google Photos & iCloud instead of self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Google Photos & iCloud if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance."}}]}]}</script>
   
   
   
@@ -122,6 +122,66 @@
   </table>
 </div>
 
+
+<div class="section-hd"><h2>Cost Comparison: Google Photos &amp; iCloud vs Self-Hosting</h2></div>
+<div class="table-wrap" style="margin-bottom:8px">
+  <table>
+    <thead><tr><th>Scenario</th><th>Google Photos &amp; iCloud (SaaS)</th><th>Open-Source Self-Hosted</th></tr></thead>
+    <tbody>
+      
+      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · $3–$10+ / mo storage tiers</td><td>Free &amp; open source (hosting only)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost (1 plan)</strong></td><td>$36–$120/yr (flat, from $3–$10+ / mo storage tiers)</td><td>Hetzner Cloud CAX11 (ARM64) / CX22 (x86): ~$4.10 / mo (≈$49.20/yr, 4 GB RAM)</td></tr>
+      
+      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+<p style="color:var(--muted);font-size:12.5px">Estimates use the list prices in our catalog ($3–$10+ / mo storage tiers) and the budget VPS tiers we track. Promotional hosting prices change often — verify the final price on the provider checkout page. Try the <a href="../../calculator/">savings calculator</a> with your own team size.</p>
+
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
+  <div class="card">
+    <h3>Deployment & Resource Requirements</h3>
+    <p><strong>Recommended server:</strong> 2–4 GB RAM Linux VPS for a typical Media &amp; Cloud Storage workload.</p>
+    
+    <p><strong>Immich:</strong> Docker Compose · AGPL-3.0 · TypeScript</p>
+    
+    <p><strong>PhotoPrism:</strong> Docker Compose · Custom · Go</p>
+    
+    <p><strong>Nextcloud:</strong> Docker Compose · AGPL-3.0 · PHP</p>
+    
+    <p>Plan for automated backups and OS/app updates — self-hosting trades the SaaS bill for a small amount of server maintenance.</p>
+  </div>
+  <div class="card">
+    <h3>Who Should Switch — and Who Should Not</h3>
+    <p>✅ Teams that want to stop paying $3–$10+ / mo storage tiers and keep media &amp; cloud storage data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Docker Compose on a 2–4 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Immich, PhotoPrism, Nextcloud).</p>
+    <p>⚠️ Stay on Google Photos &amp; iCloud if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>⚠️ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
+  </div>
+</div>
+
+
+<div class="section-hd"><h2>Head-to-Head: Google Photos &amp; iCloud vs Each Alternative</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/google-photos-vs-immich/">Google Photos &amp; iCloud vs Immich</a></h3>
+    <p>Should you pay $3–$10+ / mo storage tiers for Google Photos &amp; iCloud or self-host Immich for free?</p>
+    <div class="card-foot"><span>Save $3–$10+ / mo storage tiers with self-hosted Immich</span><a href="../../compare/google-photos-vs-immich/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/google-photos-vs-photoprism/">Google Photos &amp; iCloud vs PhotoPrism</a></h3>
+    <p>Should you pay $3–$10+ / mo storage tiers for Google Photos &amp; iCloud or self-host PhotoPrism for free?</p>
+    <div class="card-foot"><span>Save $3–$10+ / mo storage tiers with self-hosted PhotoPrism</span><a href="../../compare/google-photos-vs-photoprism/">Read →</a></div>
+  </article>
+  
+</div>
+
+
 <section class="aff-box">
   <h2 style="margin:0 0 8px;font-size:18px">Self-Host Immich for Under $5/month</h2>
   <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Most alternatives to Google Photos &amp; iCloud run smoothly on a <strong>2–4 GB RAM</strong> Linux VPS — costing less than a single monthly SaaS seat.</p>
@@ -156,22 +216,84 @@
 
 <section class="card" style="margin-top:24px">
   <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
+  
   <div class="faq-item">
-    <h4>What is the most popular open-source alternative to Google Photos &amp; iCloud?</h4>
-    <p>Immich (immich-app/immich) is one of the leading open-source replacements for Google Photos &amp; iCloud, offering Fast, polished Google Photos replacement with mobile auto-backup, timeline scrubbing, and smart search.</p>
+    <h4>What is the best open-source alternative to Google Photos &amp; iCloud?</h4>
+    <p>Immich (123,570 GitHub stars) is our top pick: Fast, polished Google Photos replacement with mobile auto-backup, timeline scrubbing, and smart search. Other strong options in this guide: PhotoPrism, Nextcloud.</p>
   </div>
+  
   <div class="faq-item">
     <h4>How much does it cost to self-host a Google Photos &amp; iCloud alternative?</h4>
-    <p>The software itself is free and open source. You only pay for hosting — typically $0 on Oracle Always Free or $2–$5/month on a 2–4 GB RAM KVM VPS.</p>
+    <p>The software is free and open source; you only pay for hosting. A 2–4 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $3–$10+ / mo storage tiers for Google Photos &amp; iCloud. A suitable tracked option is Hetzner Cloud (CAX11 (ARM64) / CX22 (x86)) at ~$4.10 / mo.</p>
   </div>
+  
+  <div class="faq-item">
+    <h4>How do I deploy a Google Photos &amp; iCloud alternative?</h4>
+    <p>Provision a 2–4 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Immich: Docker Compose; PhotoPrism: Docker Compose; Nextcloud: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>When should I stay on Google Photos &amp; iCloud instead of self-hosting?</h4>
+    <p>Stay on Google Photos &amp; iCloud if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance.</p>
+  </div>
+  
 </section>
+
+
+<div class="section-hd"><h2>Related Open-Source Alternative Guides</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Docs &amp; Knowledge Base</span>
+    <h3><a href="../../alternatives/notion/">Best Open-Source Alternatives to Notion</a></h3>
+    <p>Keep full ownership of your team wiki, docs, and databases with fast, privacy-first open-source Notion alternatives you can self-host on a $4 VPS.</p>
+    <div class="card-foot"><span>Replaces $10–$20 / user / mo</span><a href="../../alternatives/notion/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">PaaS &amp; Deployment</span>
+    <h3><a href="../../alternatives/vercel/">Best Open-Source Alternatives to Vercel &amp; Heroku</a></h3>
+    <p>Deploy Next.js, Docker apps, and Postgres databases on your own $4 Hetzner or RackNerd server with zero seat fees or surprise bandwidth bills.</p>
+    <div class="card-foot"><span>Replaces $20+ / user / mo + bandwidth overages</span><a href="../../alternatives/vercel/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">AI Chat &amp; LLM UI</span>
+    <h3><a href="../../alternatives/chatgpt-plus/">Best Open-Source Alternatives to ChatGPT Plus / Team</a></h3>
+    <p>Switch to pay-as-you-go API keys (DeepSeek, Gemini, Claude, OpenAI) or local Ollama models inside a self-hosted web UI shared with your whole team.</p>
+    <div class="card-foot"><span>Replaces $20–$30 / user / mo</span><a href="../../alternatives/chatgpt-plus/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Workflow Automation</span>
+    <h3><a href="../../alternatives/zapier/">Best Open-Source Alternatives to Zapier &amp; Make</a></h3>
+    <p>Run thousands of automated webhooks, AI agent pipelines, and SaaS integrations without paying per-task overages.</p>
+    <div class="card-foot"><span>Replaces $29–$99+ / mo per task tier</span><a href="../../alternatives/zapier/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">No-Code Database</span>
+    <h3><a href="../../alternatives/airtable/">Best Open-Source Alternatives to Airtable</a></h3>
+    <p>Turn any PostgreSQL or SQLite database into a collaborative spreadsheet-database with unlimited rows and API calls.</p>
+    <div class="card-foot"><span>Replaces $20–$45 / seat / mo</span><a href="../../alternatives/airtable/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Backend-as-a-Service</span>
+    <h3><a href="../../alternatives/firebase/">Best Open-Source Alternatives to Firebase</a></h3>
+    <p>Get authentication, real-time databases, file storage, and edge functions without proprietary NoSQL vendor lock-in.</p>
+    <div class="card-foot"><span>Replaces Usage-based (vendor lock-in)</span><a href="../../alternatives/firebase/">Compare →</a></div>
+  </article>
+  
+</div>
+
 
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 10:12 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>DevStack Radar</strong> · Updated 2026-12-23 11:32 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>
