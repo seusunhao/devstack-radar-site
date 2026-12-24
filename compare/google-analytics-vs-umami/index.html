@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Google Analytics (GA4) vs Umami: which one is better in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Choose Google Analytics (GA4) if you want zero server maintenance and have budget for Free (cookie banners & data sharing). Choose Umami (umami-software/umami) if you want 100% data ownership, zero per-seat pricing, and can run Docker / Vercel + Neon on a 512 MB – 2 GB RAM VPS."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Umami really free compared to Google Analytics (GA4)?", "acceptedAnswer": {"@type": "Answer", "text": "Umami is free and open source (MIT); you only pay for hosting. A 512 MB – 2 GB RAM VPS typically costs $0 on an always-free tier or roughly $2–$5/month, versus Free (cookie banners & data sharing) for Google Analytics (GA4)."}}, {"@type": "Question", "name": "How hard is it to self-host Umami?", "acceptedAnswer": {"@type": "Answer", "text": "Umami deploys via Docker / Vercel + Neon on a 512 MB – 2 GB RAM Linux VPS. You are responsible for backups, updates, and uptime — the main trade-off versus managed SaaS."}}, {"@type": "Question", "name": "Who should stay on Google Analytics (GA4) instead of switching to Umami?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Google Analytics (GA4) if you need vendor support or an SLA, or if nobody on your team can maintain a server. Switch to Umami if per-seat pricing (Free (cookie banners & data sharing)) or data ownership is the bigger pain."}}]}</script>
   
   
   
@@ -101,6 +101,57 @@
   </table>
 </div>
 
+
+<div class="section-hd"><h2>Cost Breakdown</h2></div>
+<div class="table-wrap" style="margin-bottom:8px">
+  <table>
+    <thead><tr><th>Scenario</th><th>Google Analytics (GA4)</th><th>Umami</th></tr></thead>
+    <tbody>
+      
+      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · Free (cookie banners &amp; data sharing)</td><td>Free &amp; open source (hosting only)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost</strong></td><td>Free (cookie banners &amp; data sharing)</td><td>RackNerd Annual Promo KVM VPS: $11–$25 / yr (≈$18/yr, 1–2.5 GB RAM)</td></tr>
+      
+      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+<p style="color:var(--muted);font-size:12.5px">Estimates use catalog list prices and the budget VPS tiers we track; promotional prices change often, so verify the final price at checkout.</p>
+
+
+
+<div class="section-hd"><h2>Deployment & Requirements</h2></div>
+<div class="table-wrap" style="margin-bottom:24px">
+  <table>
+    <tbody>
+      
+      <tr><td><strong>Recommended server</strong></td><td>512 MB – 2 GB RAM Linux VPS for a typical Web Analytics workload</td></tr>
+      
+      <tr><td><strong>Umami deployment</strong></td><td>Docker / Vercel + Neon</td></tr>
+      
+      <tr><td><strong>License / stack</strong></td><td>MIT · TypeScript</td></tr>
+      
+      <tr><td><strong>Project activity</strong></td><td>41,001 GitHub stars · last push 2026-12-23</td></tr>
+      
+      <tr><td><strong>You operate</strong></td><td>Backups, security updates, and uptime for your own server</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
+  <div class="card">
+    <h3>Choose Google Analytics (GA4) if…</h3>
+    <p>✅ Stay on Google Analytics (GA4) if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>✅ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
+  </div>
+  <div class="card">
+    <h3>Choose Umami if…</h3>
+    <p>✅ Teams that want to stop paying Free (cookie banners &amp; data sharing) and keep web analytics data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Docker / Vercel + Neon on a 512 MB – 2 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Umami, Plausible Analytics, Matomo).</p>
+  </div>
+</div>
+
 <div class="card" style="margin-bottom:22px">
   <h2 style="margin:0 0 8px;font-size:18px">Bottom Line: Which Should You Choose?</h2>
   <p>Choose Google Analytics (GA4) if you want zero server maintenance and have budget for Free (cookie banners &amp; data sharing). Choose Umami (umami-software/umami) if you want 100% data ownership, zero per-seat pricing, and can run Docker / Vercel + Neon on a 512 MB – 2 GB RAM VPS.</p>
@@ -108,8 +159,32 @@
     
     <a class="btn" href="https://github.com/umami-software/umami" target="_blank" rel="noopener noreferrer">Explore Umami on GitHub →</a>
     <a class="btn btn-ghost" href="../../calculator/">Estimate Annual Savings →</a>
+    <a class="btn btn-ghost" href="../../alternatives/google-analytics/">All Google Analytics (GA4) Alternatives →</a>
+    <a class="btn btn-ghost" href="../../tools/umami/">Self-Host Umami Guide →</a>
   </div>
 </div>
+
+
+<section class="card" style="margin-bottom:22px">
+  <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
+  
+  <div class="faq-item">
+    <h4>Is Umami really free compared to Google Analytics (GA4)?</h4>
+    <p>Umami is free and open source (MIT); you only pay for hosting. A 512 MB – 2 GB RAM VPS typically costs $0 on an always-free tier or roughly $2–$5/month, versus Free (cookie banners &amp; data sharing) for Google Analytics (GA4).</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>How hard is it to self-host Umami?</h4>
+    <p>Umami deploys via Docker / Vercel + Neon on a 512 MB – 2 GB RAM Linux VPS. You are responsible for backups, updates, and uptime — the main trade-off versus managed SaaS.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>Who should stay on Google Analytics (GA4) instead of switching to Umami?</h4>
+    <p>Stay on Google Analytics (GA4) if you need vendor support or an SLA, or if nobody on your team can maintain a server. Switch to Umami if per-seat pricing (Free (cookie banners &amp; data sharing)) or data ownership is the bigger pain.</p>
+  </div>
+  
+</section>
+
 
 
 <section class="aff-box">
@@ -141,12 +216,61 @@
 </section>
 
 
+
+<div class="section-hd"><h2>Related Comparisons</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/google-analytics-vs-plausible-analytics/">Google Analytics (GA4) vs Plausible Analytics</a></h3>
+    <p>Should you pay Free (cookie banners &amp; data sharing) for Google Analytics (GA4) or self-host Plausible Analytics for free?</p>
+    <div class="card-foot"><span>Save Free (cookie banners &amp; data sharing) with self-hosted Plausible Analytics</span><a href="../../compare/google-analytics-vs-plausible-analytics/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/notion-vs-affine/">Notion vs AFFiNE</a></h3>
+    <p>Should you pay $10–$20 / user / mo for Notion or self-host AFFiNE for free?</p>
+    <div class="card-foot"><span>Save $10–$20 / user / mo with self-hosted AFFiNE</span><a href="../../compare/notion-vs-affine/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/notion-vs-appflowy/">Notion vs AppFlowy</a></h3>
+    <p>Should you pay $10–$20 / user / mo for Notion or self-host AppFlowy for free?</p>
+    <div class="card-foot"><span>Save $10–$20 / user / mo with self-hosted AppFlowy</span><a href="../../compare/notion-vs-appflowy/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/vercel-vs-coolify/">Vercel &amp; Heroku vs Coolify</a></h3>
+    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Coolify for free?</p>
+    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Coolify</span><a href="../../compare/vercel-vs-coolify/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/vercel-vs-dokploy/">Vercel &amp; Heroku vs Dokploy</a></h3>
+    <p>Should you pay $20+ / user / mo + bandwidth overages for Vercel &amp; Heroku or self-host Dokploy for free?</p>
+    <div class="card-foot"><span>Save $20+ / user / mo + bandwidth overages with self-hosted Dokploy</span><a href="../../compare/vercel-vs-dokploy/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/chatgpt-plus-vs-open-webui/">ChatGPT Plus / Team vs Open WebUI</a></h3>
+    <p>Should you pay $20–$30 / user / mo for ChatGPT Plus / Team or self-host Open WebUI for free?</p>
+    <div class="card-foot"><span>Save $20–$30 / user / mo with self-hosted Open WebUI</span><a href="../../compare/chatgpt-plus-vs-open-webui/">Read →</a></div>
+  </article>
+  
+</div>
+
+
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-24 04:12 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-24 05:07 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>

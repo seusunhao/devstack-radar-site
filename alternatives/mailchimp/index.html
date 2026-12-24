@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../styles.css" />
   
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Mailchimp (Self-Hosted Newsletters)", "url": "https://fossdeals.com/alternatives/mailchimp/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Listmonk", "url": "https://github.com/knadh/listmonk"}, {"@type": "ListItem", "position": 2, "name": "BillionMail", "url": "https://github.com/aaPanel/BillionMail"}, {"@type": "ListItem", "position": 3, "name": "Keila", "url": "https://github.com/pentacent/keila"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Mailchimp & ConvertKit?", "acceptedAnswer": {"@type": "Answer", "text": "Listmonk is a leading open-source alternative to Mailchimp & ConvertKit: High-performance single-binary Go newsletter and mailing list manager capable of millions of subscribers."}}, {"@type": "Question", "name": "How much does it cost to self-host a Mailchimp & ConvertKit alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Open-source alternatives are free; self-hosting typically needs 512 MB – 1 GB RAM on a $0-$5/month VPS."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "Best Open-Source Alternatives to Mailchimp (Self-Hosted Newsletters)", "url": "https://fossdeals.com/alternatives/mailchimp/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Listmonk", "url": "https://github.com/knadh/listmonk"}, {"@type": "ListItem", "position": 2, "name": "BillionMail", "url": "https://github.com/aaPanel/BillionMail"}, {"@type": "ListItem", "position": 3, "name": "Keila", "url": "https://github.com/pentacent/keila"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best open-source alternative to Mailchimp & ConvertKit?", "acceptedAnswer": {"@type": "Answer", "text": "Listmonk (24,814 GitHub stars) is our top pick: High-performance single-binary Go newsletter and mailing list manager capable of millions of subscribers. Other strong options in this guide: BillionMail, Keila."}}, {"@type": "Question", "name": "How much does it cost to self-host a Mailchimp & ConvertKit alternative?", "acceptedAnswer": {"@type": "Answer", "text": "The software is free and open source; you only pay for hosting. A 512 MB – 1 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $20–$100+ / mo as list grows for Mailchimp & ConvertKit. A suitable tracked option is RackNerd (Annual Promo KVM VPS) at $11–$25 / yr."}}, {"@type": "Question", "name": "How do I deploy a Mailchimp & ConvertKit alternative?", "acceptedAnswer": {"@type": "Answer", "text": "Provision a 512 MB – 1 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Listmonk: Docker + PostgreSQL; BillionMail: Docker Compose; Keila: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups."}}, {"@type": "Question", "name": "When should I stay on Mailchimp & ConvertKit instead of self-hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Stay on Mailchimp & ConvertKit if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance."}}]}]}</script>
   
   
   
@@ -118,6 +118,66 @@
   </table>
 </div>
 
+
+<div class="section-hd"><h2>Cost Comparison: Mailchimp &amp; ConvertKit vs Self-Hosting</h2></div>
+<div class="table-wrap" style="margin-bottom:8px">
+  <table>
+    <thead><tr><th>Scenario</th><th>Mailchimp &amp; ConvertKit (SaaS)</th><th>Open-Source Self-Hosted</th></tr></thead>
+    <tbody>
+      
+      <tr><td><strong>Software license</strong></td><td>Proprietary SaaS · $20–$100+ / mo as list grows</td><td>Free &amp; open source (hosting only)</td></tr>
+      
+      <tr><td><strong>Estimated annual cost (1 plan)</strong></td><td>$240–$1,200/yr (flat, from $20–$100+ / mo as list grows)</td><td>RackNerd Annual Promo KVM VPS: $11–$25 / yr (≈$18/yr, 1–2.5 GB RAM)</td></tr>
+      
+      <tr><td><strong>Always-free hosting option</strong></td><td>—</td><td>Oracle Cloud Always Free (ARM Ampere A1 + AMD Micro): $0 / Always Free. Caveat: Strict identity verification; ARM capacity varies by region</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+<p style="color:var(--muted);font-size:12.5px">Estimates use the list prices in our catalog ($20–$100+ / mo as list grows) and the budget VPS tiers we track. Promotional hosting prices change often — verify the final price on the provider checkout page. Try the <a href="../../calculator/">savings calculator</a> with your own team size.</p>
+
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:22px 0">
+  <div class="card">
+    <h3>Deployment & Resource Requirements</h3>
+    <p><strong>Recommended server:</strong> 512 MB – 1 GB RAM Linux VPS for a typical Newsletters &amp; Email workload.</p>
+    
+    <p><strong>Listmonk:</strong> Docker + PostgreSQL · AGPL-3.0 · Go</p>
+    
+    <p><strong>BillionMail:</strong> Docker Compose · AGPL-3.0 · Go</p>
+    
+    <p><strong>Keila:</strong> Docker Compose · AGPL-3.0 · Elixir</p>
+    
+    <p>Plan for automated backups and OS/app updates — self-hosting trades the SaaS bill for a small amount of server maintenance.</p>
+  </div>
+  <div class="card">
+    <h3>Who Should Switch — and Who Should Not</h3>
+    <p>✅ Teams that want to stop paying $20–$100+ / mo as list grows and keep newsletters &amp; email data on their own server.</p><p>✅ Indie hackers and small teams comfortable running Docker + PostgreSQL on a 512 MB – 1 GB RAM VPS.</p><p>✅ Anyone who needs full data ownership or offline/local-first workflows (Listmonk, BillionMail, Keila).</p>
+    <p>⚠️ Stay on Mailchimp &amp; ConvertKit if you need vendor support, SLAs, or zero-maintenance hosting.</p><p>⚠️ Stay on SaaS if nobody on the team can own backups, updates, and uptime for a self-hosted server.</p>
+  </div>
+</div>
+
+
+<div class="section-hd"><h2>Head-to-Head: Mailchimp &amp; ConvertKit vs Each Alternative</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/mailchimp-vs-listmonk/">Mailchimp &amp; ConvertKit vs Listmonk</a></h3>
+    <p>Should you pay $20–$100+ / mo as list grows for Mailchimp &amp; ConvertKit or self-host Listmonk for free?</p>
+    <div class="card-foot"><span>Save $20–$100+ / mo as list grows with self-hosted Listmonk</span><a href="../../compare/mailchimp-vs-listmonk/">Read →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">SaaS vs OSS Comparison</span>
+    <h3><a href="../../compare/mailchimp-vs-billionmail/">Mailchimp &amp; ConvertKit vs BillionMail</a></h3>
+    <p>Should you pay $20–$100+ / mo as list grows for Mailchimp &amp; ConvertKit or self-host BillionMail for free?</p>
+    <div class="card-foot"><span>Save $20–$100+ / mo as list grows with self-hosted BillionMail</span><a href="../../compare/mailchimp-vs-billionmail/">Read →</a></div>
+  </article>
+  
+</div>
+
+
 <section class="aff-box">
   <h2 style="margin:0 0 8px;font-size:18px">Self-Host Listmonk for Under $5/month</h2>
   <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Most alternatives to Mailchimp &amp; ConvertKit run smoothly on a <strong>512 MB – 1 GB RAM</strong> Linux VPS — costing less than a single monthly SaaS seat.</p>
@@ -152,22 +212,84 @@
 
 <section class="card" style="margin-top:24px">
   <h2 style="margin:0 0 8px;font-size:18px">Frequently Asked Questions</h2>
+  
   <div class="faq-item">
-    <h4>What is the most popular open-source alternative to Mailchimp &amp; ConvertKit?</h4>
-    <p>Listmonk (knadh/listmonk) is one of the leading open-source replacements for Mailchimp &amp; ConvertKit, offering High-performance single-binary Go newsletter and mailing list manager capable of millions of subscribers.</p>
+    <h4>What is the best open-source alternative to Mailchimp &amp; ConvertKit?</h4>
+    <p>Listmonk (24,814 GitHub stars) is our top pick: High-performance single-binary Go newsletter and mailing list manager capable of millions of subscribers. Other strong options in this guide: BillionMail, Keila.</p>
   </div>
+  
   <div class="faq-item">
     <h4>How much does it cost to self-host a Mailchimp &amp; ConvertKit alternative?</h4>
-    <p>The software itself is free and open source. You only pay for hosting — typically $0 on Oracle Always Free or $2–$5/month on a 512 MB – 1 GB RAM KVM VPS.</p>
+    <p>The software is free and open source; you only pay for hosting. A 512 MB – 1 GB RAM Linux VPS typically costs $0 on an always-free tier or roughly $2–$5/month on a budget KVM plan, versus $20–$100+ / mo as list grows for Mailchimp &amp; ConvertKit. A suitable tracked option is RackNerd (Annual Promo KVM VPS) at $11–$25 / yr.</p>
   </div>
+  
+  <div class="faq-item">
+    <h4>How do I deploy a Mailchimp &amp; ConvertKit alternative?</h4>
+    <p>Provision a 512 MB – 1 GB RAM Ubuntu/Debian VPS, then deploy with the method each project documents — Listmonk: Docker + PostgreSQL; BillionMail: Docker Compose; Keila: Docker Compose. Put it behind HTTPS (e.g. Cloudflare DNS) and schedule automated backups.</p>
+  </div>
+  
+  <div class="faq-item">
+    <h4>When should I stay on Mailchimp &amp; ConvertKit instead of self-hosting?</h4>
+    <p>Stay on Mailchimp &amp; ConvertKit if you need vendor support or an SLA, or if nobody on your team can own backups, security updates, and uptime. Self-hosting trades the subscription bill for a small amount of server maintenance.</p>
+  </div>
+  
 </section>
+
+
+<div class="section-hd"><h2>Related Open-Source Alternative Guides</h2></div>
+<div class="grid">
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Password Managers</span>
+    <h3><a href="../../alternatives/1password/">Best Open-Source Alternatives to 1Password &amp; LastPass</a></h3>
+    <p>Sync encrypted passwords, passkeys, and 2FA codes across all devices on your own tiny VPS.</p>
+    <div class="card-foot"><span>Replaces $3–$8 / user / mo</span><a href="../../alternatives/1password/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Scheduling</span>
+    <h3><a href="../../alternatives/calendly/">Best Open-Source Alternatives to Calendly</a></h3>
+    <p>Embed white-label booking links, payment-gated calls, and team round-robin scheduling on your own domain.</p>
+    <div class="card-foot"><span>Replaces $12–$20 / seat / mo</span><a href="../../alternatives/calendly/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Media &amp; Cloud Storage</span>
+    <h3><a href="../../alternatives/google-photos/">Best Open-Source Alternatives to Google Photos &amp; iCloud</a></h3>
+    <p>Back up mobile photos automatically with on-server AI face/object search and zero monthly storage rent.</p>
+    <div class="card-foot"><span>Replaces $3–$10+ / mo storage tiers</span><a href="../../alternatives/google-photos/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">Docs &amp; Knowledge Base</span>
+    <h3><a href="../../alternatives/notion/">Best Open-Source Alternatives to Notion</a></h3>
+    <p>Keep full ownership of your team wiki, docs, and databases with fast, privacy-first open-source Notion alternatives you can self-host on a $4 VPS.</p>
+    <div class="card-foot"><span>Replaces $10–$20 / user / mo</span><a href="../../alternatives/notion/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">PaaS &amp; Deployment</span>
+    <h3><a href="../../alternatives/vercel/">Best Open-Source Alternatives to Vercel &amp; Heroku</a></h3>
+    <p>Deploy Next.js, Docker apps, and Postgres databases on your own $4 Hetzner or RackNerd server with zero seat fees or surprise bandwidth bills.</p>
+    <div class="card-foot"><span>Replaces $20+ / user / mo + bandwidth overages</span><a href="../../alternatives/vercel/">Compare →</a></div>
+  </article>
+  
+  <article class="card">
+    <span class="pill purple" style="width:fit-content">AI Chat &amp; LLM UI</span>
+    <h3><a href="../../alternatives/chatgpt-plus/">Best Open-Source Alternatives to ChatGPT Plus / Team</a></h3>
+    <p>Switch to pay-as-you-go API keys (DeepSeek, Gemini, Claude, OpenAI) or local Ollama models inside a self-hosted web UI shared with your whole team.</p>
+    <div class="card-foot"><span>Replaces $20–$30 / user / mo</span><a href="../../alternatives/chatgpt-plus/">Compare →</a></div>
+  </article>
+  
+</div>
+
 
   </main>
 
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-24 04:12 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-24 05:07 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../../about/">About</a>
