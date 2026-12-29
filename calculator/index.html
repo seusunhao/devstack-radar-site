@@ -48,7 +48,7 @@
     
 <section class="hero">
   <h1>SaaS Bill Savings Calculator — Self-Hosting ROI (2026)</h1>
-  <p>Select the paid SaaS subscriptions your team uses today and see how much you can save every year by switching to open-source alternatives on a budget VPS.</p>
+  <p>Select the paid SaaS subscriptions your team uses today and see realistic VPS sizing, RAM requirements, and estimated annual savings from self-hosting open-source alternatives.</p>
 </section>
 
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(310px,1fr))">
@@ -67,21 +67,25 @@
       </div>
       <div style="background:var(--surface-2);padding:12px;border-radius:10px">
         <div class="sub">Self-Hosted VPS / yr</div>
-        <div id="vpsSpend" style="font-size:24px;font-weight:800;color:var(--blue)">$48</div>
+        <div id="vpsSpend" style="font-size:24px;font-weight:800;color:var(--accent)">$96</div>
+        <div id="vpsTierHint" class="sub" style="font-size:11.5px;margin-top:2px">Est. 8 GB RAM KVM VPS</div>
       </div>
     </div>
-    <div style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);padding:14px;border-radius:10px;margin-bottom:14px">
-      <div class="sub">Estimated Annual Savings</div>
-      <div id="netSavings" style="font-size:30px;font-weight:800;color:var(--green)">$3,477 / yr</div>
+    <div style="background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);padding:14px;border-radius:10px;margin-bottom:12px">
+      <div class="sub">Estimated Annual Infrastructure Savings</div>
+      <div id="netSavings" style="font-size:30px;font-weight:800;color:var(--green)">$3,429 / yr</div>
+    </div>
+    <div id="apiCaveat" style="display:block;background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.35);padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:12.5px;color:#fde68a">
+      <strong>Note on Open WebUI:</strong> Replacing ChatGPT Plus requires pay-as-you-go LLM API usage in addition to the VPS. <a href="../llm-pricing/" style="color:var(--accent)">Estimate your monthly token bill →</a>
     </div>
     <div id="stackList" class="sub"><strong>Recommended Open-Source Replacements:</strong><br>• Notion Plus → AppFlowy / Outline<br>• Slack Pro → Mattermost / Zulip<br>• ChatGPT Plus / Team → Open WebUI + API<br>• Vercel Pro → Coolify / Dokploy</div>
-    <p class="sub" style="margin-top:10px">Default example: 5 users on Notion Plus, Slack Pro, ChatGPT Plus / Team and Vercel Pro at the low end of the list-price ranges in our alternatives catalog, replaced by open-source apps on one ~$48/yr budget VPS. Adjust the team size and stack to match your own bill; promotional prices change, so verify at checkout.</p>
+    <p class="sub" style="margin-top:10px">VPS sizing sums estimated container RAM for each selected app plus OS overhead and team concurrency headroom. Estimates exclude domain renewal, offsite backup storage, LLM API token spend, and your own admin/maintenance time.</p>
   </div>
 </div>
 
 <section class="aff-box">
-  <h2 style="margin:0 0 8px;font-size:18px">Host Your Entire Open-Source Stack on 1 Budget VPS</h2>
-  <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">One 2–4 GB KVM server running Coolify or Docker Compose easily handles 3–5 self-hosted team apps.</p>
+  <h2 style="margin:0 0 8px;font-size:18px">Host Your Open-Source Stack on a Right-Sized KVM VPS</h2>
+  <p style="margin:0 0 14px;color:var(--muted);font-size:13.5px">Match RAM to your actual stack: 2 GB works for 1–2 lightweight apps, while 4–8 GB comfortably runs a multi-app Docker / Coolify setup with headroom for Postgres and Redis.</p>
   <div class="grid-4">
     
     <div class="card">
@@ -110,35 +114,50 @@
 
 <script>
 const ITEMS = [
-  { id:'notion', name:'Notion Plus', perUser:10, flat:0, alt:'AppFlowy / Outline', link:'../alternatives/notion/', on:true },
-  { id:'slack', name:'Slack Pro', perUser:8.75, flat:0, alt:'Mattermost / Zulip', link:'../alternatives/slack/', on:true },
-  { id:'chatgpt', name:'ChatGPT Plus / Team', perUser:20, flat:0, alt:'Open WebUI + API', link:'../alternatives/chatgpt-plus/', on:true },
-  { id:'vercel', name:'Vercel Pro', perUser:20, flat:0, alt:'Coolify / Dokploy', link:'../alternatives/vercel/', on:true },
-  { id:'zapier', name:'Zapier Professional', perUser:0, flat:49, alt:'n8n / Activepieces', link:'../alternatives/zapier/', on:false },
-  { id:'airtable', name:'Airtable Team', perUser:20, flat:0, alt:'NocoDB / Baserow', link:'../alternatives/airtable/', on:false },
-  { id:'linear', name:'Linear / Jira', perUser:10, flat:0, alt:'Plane / Huly', link:'../alternatives/linear/', on:false },
-  { id:'datadog', name:'Datadog / Uptime SaaS', perUser:0, flat:35, alt:'Uptime Kuma / SigNoz', link:'../alternatives/datadog/', on:false },
-  { id:'1password', name:'1Password Business', perUser:8, flat:0, alt:'Vaultwarden', link:'../alternatives/1password/', on:false },
-  { id:'calendly', name:'Calendly Standard', perUser:12, flat:0, alt:'Cal.com', link:'../alternatives/calendly/', on:false },
+  { id:'notion',    name:'Notion Plus',           perUser:10,   flat:0,  ramGb:2,   alt:'AppFlowy / Outline',   link:'../alternatives/notion/',        on:true },
+  { id:'slack',     name:'Slack Pro',             perUser:8.75, flat:0,  ramGb:2,   alt:'Mattermost / Zulip',   link:'../alternatives/slack/',         on:true },
+  { id:'chatgpt',   name:'ChatGPT Plus / Team',   perUser:20,   flat:0,  ramGb:1,   alt:'Open WebUI + API',     link:'../alternatives/chatgpt-plus/',  on:true, apiNote:true },
+  { id:'vercel',    name:'Vercel Pro',            perUser:20,   flat:0,  ramGb:2,   alt:'Coolify / Dokploy',    link:'../alternatives/vercel/',        on:true },
+  { id:'zapier',    name:'Zapier Professional',   perUser:0,    flat:49, ramGb:1,   alt:'n8n / Activepieces',   link:'../alternatives/zapier/',        on:false },
+  { id:'airtable',  name:'Airtable Team',         perUser:20,   flat:0,  ramGb:1.5, alt:'NocoDB / Baserow',     link:'../alternatives/airtable/',      on:false },
+  { id:'linear',    name:'Linear / Jira',         perUser:10,   flat:0,  ramGb:2,   alt:'Plane / Huly',         link:'../alternatives/linear/',        on:false },
+  { id:'datadog',   name:'Datadog / Uptime SaaS', perUser:0,    flat:35, ramGb:2,   alt:'Uptime Kuma / SigNoz', link:'../alternatives/datadog/',       on:false },
+  { id:'1password', name:'1Password Business',    perUser:8,    flat:0,  ramGb:0.5, alt:'Vaultwarden',          link:'../alternatives/1password/',     on:false },
+  { id:'calendly',  name:'Calendly Standard',     perUser:12,   flat:0,  ramGb:1,   alt:'Cal.com',              link:'../alternatives/calendly/',      on:false },
 ];
 const box = document.getElementById('saasChecks');
 box.innerHTML = ITEMS.map(x => `
   <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;cursor:pointer">
-    <span><input type="checkbox" data-id="${x.id}" ${x.on?'checked':''}/> <strong>${x.name}</strong></span>
+    <span><input type="checkbox" data-id="${x.id}" ${x.on?'checked':''}/> <strong>${x.name}</strong> <span class="sub">(~${x.ramGb} GB)</span></span>
     <span class="sub">${x.perUser ? '$'+x.perUser+'/user/mo' : '$'+x.flat+'/mo'}</span>
   </label>
 `).join('');
+
+function sizeVps(checked, users) {
+  if (!checked.length) return { annual: 0, label: 'No server needed' };
+  const appRam = checked.reduce((s, x) => s + x.ramGb, 0);
+  const userOverhead = users > 20 ? 4 : (users > 10 ? 2 : 0);
+  const totalRam = Math.ceil(0.5 + appRam + userOverhead);
+  if (totalRam <= 2)  return { annual: 24,  label: `Est. ${totalRam} GB RAM budget KVM` };
+  if (totalRam <= 4)  return { annual: 48,  label: `Est. 4 GB RAM KVM VPS (~$${4}/mo)` };
+  if (totalRam <= 8)  return { annual: 96,  label: `Est. 8 GB RAM KVM VPS (~$${8}/mo)` };
+  if (totalRam <= 16) return { annual: 180, label: `Est. 16 GB RAM KVM VPS (~$${15}/mo)` };
+  return { annual: 300, label: `Est. 32 GB RAM server (~$${25}/mo)` };
+}
 
 function recalc(){
   const users = Number(document.getElementById('teamSize').value || 5);
   document.getElementById('teamLabel').textContent = users;
   const checked = Array.from(box.querySelectorAll('input:checked')).map(i => ITEMS.find(x => x.id === i.dataset.id));
   const annualSaas = checked.reduce((sum, x) => sum + ((x.perUser * users) + x.flat) * 12, 0);
-  const vpsCost = checked.length <= 2 ? 15 : (checked.length <= 5 ? 48 : 96);
-  const savings = Math.max(0, annualSaas - vpsCost);
+  const vps = sizeVps(checked, users);
+  const savings = Math.max(0, annualSaas - vps.annual);
+  const hasApi = checked.some(x => x.apiNote);
   document.getElementById('curSpend').textContent = '$' + Math.round(annualSaas).toLocaleString();
-  document.getElementById('vpsSpend').textContent = '$' + vpsCost;
+  document.getElementById('vpsSpend').textContent = '$' + vps.annual + (hasApi ? ' + API' : '');
+  document.getElementById('vpsTierHint').textContent = vps.label;
   document.getElementById('netSavings').textContent = '$' + Math.round(savings).toLocaleString() + ' / yr';
+  document.getElementById('apiCaveat').style.display = hasApi ? 'block' : 'none';
   document.getElementById('stackList').innerHTML = checked.length
     ? '<strong>Recommended Open-Source Replacements:</strong><br>' + checked.map(x => `• ${x.name} → <a href="${x.link}">${x.alt}</a>`).join('<br>')
     : 'Select at least one SaaS tool on the left.';
@@ -153,7 +172,7 @@ recalc();
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-29 14:41 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-29 14:58 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../about/">About</a>

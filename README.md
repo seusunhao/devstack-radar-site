@@ -1,7 +1,7 @@
 # FossDeals — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://fossdeals.com/](https://fossdeals.com/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-29 14:41 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-29 14:58 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://fossdeals.com/ai/)
