@@ -50,3 +50,14 @@ th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--s
 .faq-item h4 { margin: 0 0 6px; font-size: 15px; }
 .faq-item p { margin: 0; color: var(--muted); font-size: 13.5px; }
 footer { margin-top: 52px; padding: 26px 0 40px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
+@media (max-width: 760px) {
+  /* Keep the nav on one line: brand left, links scroll horizontally. */
+  .nav-inner { flex-wrap: nowrap; gap: 12px; min-height: 54px; }
+  .brand { flex: 0 0 auto; font-size: 16px; }
+  .nav-links { flex-wrap: nowrap; overflow-x: auto; gap: 14px; font-size: 13px; padding: 6px 2px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; }
+  .hero { padding: 28px 0 20px; }
+  .grid { grid-template-columns: 1fr; }
+  .search-input { min-width: 0; }
+}
