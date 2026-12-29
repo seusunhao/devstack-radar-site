@@ -1,7 +1,7 @@
 # FossDeals — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://fossdeals.com/](https://fossdeals.com/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-29 17:12 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-29 23:12 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://fossdeals.com/ai/)
@@ -13,14 +13,14 @@
 - [Head-to-Head SaaS & VPS Comparisons](https://fossdeals.com/compare/)
 
 ## Today's Top Open-Source AI Picks
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 331,566) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 277,316) — The agent that grows with you
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 225,404) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 221,702) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,843) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 331,710) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 277,472) — The agent that grows with you
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 225,506) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 221,854) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,870) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,821) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 181,781) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,498) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 181,795) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,501) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
 
 ## Cheapest Live LLM APIs (per 1M Tokens)
 - `mistralai/mistral-nemo` — Input `$0.029` / Output `$0.030` (131K ctx)
