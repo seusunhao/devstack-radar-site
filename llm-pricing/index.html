@@ -53,21 +53,13 @@
   <p>Auto-synced real per-1M-token pricing across DeepSeek, Gemini, OpenAI, Anthropic, Llama, Qwen, and Mistral models. Calculate your monthly AI API bill instantly.</p>
   <div class="meta-row">
     <span class="pill blue">60 Live Models Tracked</span>
-    <span class="pill green">Synced via OpenRouter · 2026-12-30 04:33 UTC</span>
-    <a class="pill purple" href="../deals/novita-ai/">Novita AI Credits &amp; Honest Discount Check →</a>
+    <span class="pill green">Synced via OpenRouter · 2026-12-30 05:12 UTC</span>
   </div>
 </section>
 
 <section class="card" style="margin-bottom:20px">
-  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-    <h2 style="margin:0;font-size:17px">Interactive Monthly API Cost Calculator</h2>
-    <div style="display:flex;gap:6px;flex-wrap:wrap">
-      <button type="button" class="filter-btn" data-preset="rag">RAG (10:1 in/out)</button>
-      <button type="button" class="filter-btn" data-preset="chat">Chat (1:1)</button>
-      <button type="button" class="filter-btn" data-preset="agent">Coding Agent (1:4 out-heavy)</button>
-    </div>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+  <h2 style="margin:0 0 12px;font-size:17px">Interactive Monthly API Cost Calculator</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px">
     <div>
       <label class="sub" for="reqPerDay">Daily API Requests</label>
       <input id="reqPerDay" class="search-input" style="width:100%;margin-top:4px" type="number" min="1" value="500" />
@@ -85,39 +77,19 @@
       <input id="llmSearch" class="search-input" style="width:100%;margin-top:4px" type="search" placeholder="e.g. deepseek, gemini, gpt, claude..." />
     </div>
   </div>
-  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:10px">
-    <div class="sub" id="tokenSummary"></div>
-    <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text);cursor:pointer">
-      <input id="hideFree" type="checkbox" /> Hide <code>:free</code> rate-limited tiers
-    </label>
-  </div>
+  <div class="sub" style="margin-top:10px" id="tokenSummary"></div>
 </section>
 
 <div class="table-wrap">
   <table>
     <thead>
       <tr>
-        <th>Model</th><th>Provider</th><th>Context</th><th>Input ($/1M)</th><th>Output ($/1M)</th><th>Out/In</th><th>Est. Monthly Cost</th>
+        <th>Model</th><th>Provider</th><th>Context</th><th>Input ($/1M)</th><th>Output ($/1M)</th><th>Est. Monthly Cost</th>
       </tr>
     </thead>
     <tbody id="llmBody"></tbody>
   </table>
 </div>
-
-<section class="card" style="margin-top:20px">
-  <h2 style="margin:0 0 8px;font-size:17px">Methodology &amp; Pricing Caveats</h2>
-  <p><strong>Text LLMs only:</strong> Prices are synced every 6 hours from OpenRouter's public catalog and filtered to text-output chat/reasoning LLMs (audio/music models, image generators, and safety classifiers are excluded), reserving flagship slots across major providers alongside budget and free tiers.</p>
-  <p><strong>Why rankings flip by workload:</strong> Output-to-input multipliers range from <code>1.0x</code> to <code>8.0x</code>. A model that looks cheaper on input tokens can cost significantly more on coding or reasoning workloads where output tokens dominate.</p>
-  <p><strong>Not modeled in raw token math:</strong> Prompt caching discounts (often 75–90% off cached input prefixes), hidden reasoning/thinking tokens billed at the output rate, and per-provider throughput or rate limits. Always verify final rates on your provider's billing console.</p>
-</section>
-
-
-<section class="aff-box" style="margin-top:20px">
-  <h2 style="margin:0 0 6px;font-size:17px">Get Weekly LLM Price Drops &amp; Verified VPS Deals</h2>
-  <p style="margin:0 0 12px;color:var(--muted);font-size:13.5px">One concise weekly digest tracking real API price cuts, renewal-checked VPS offers, and new developer free tiers — zero spam.</p>
-  <a class="btn" href="https://fossdeals.beehiiv.com/" target="_blank" rel="noopener">Subscribe Free →</a>
-</section>
-
 
 
 <section class="aff-box">
@@ -128,30 +100,21 @@
       <span class="pill purple" style="width:fit-content">Cheap Cloud GPUs</span>
       <h3>RunPod · $0.34/hr</h3>
       <p>On-demand &amp; spot RTX 4090 / H100 GPUs for running open-source LLMs &amp; image models.</p>
-      <div class="card-foot">
-        <a class="btn" href="https://runpod.io?ref=sno4nivg" target="_blank" rel="sponsored noopener noreferrer">Try RunPod</a>
-        
-      </div>
+      <div class="card-foot"><a class="btn" href="https://runpod.io?ref=sno4nivg" target="_blank" rel="sponsored noopener noreferrer">Try RunPod</a></div>
     </div>
     
     <div class="card">
       <span class="pill purple" style="width:fit-content">Unified LLM API</span>
       <h3>OpenRouter · Free tier + Pay-as-you-go</h3>
       <p>Single OpenAI-compatible API key for DeepSeek, Claude, Gemini, Llama, and free models.</p>
-      <div class="card-foot">
-        <a class="btn" href="https://openrouter.ai/" target="_blank" rel="sponsored noopener noreferrer">Try OpenRouter</a>
-        
-      </div>
+      <div class="card-foot"><a class="btn" href="https://openrouter.ai/" target="_blank" rel="sponsored noopener noreferrer">Try OpenRouter</a></div>
     </div>
     
     <div class="card">
       <span class="pill purple" style="width:fit-content">Cheap Open-Weight LLM APIs</span>
       <h3>Novita AI · Pay-as-you-go</h3>
       <p>Pay-as-you-go API for DeepSeek, Llama, Qwen and other open-weight models with an OpenAI-compatible endpoint.</p>
-      <div class="card-foot">
-        <a class="btn" href="https://novita.ai/?ref=zdizyjb&amp;utm_source=affiliate" target="_blank" rel="sponsored noopener noreferrer">Try Novita AI</a>
-        <a href="../deals/novita-ai/" style="font-size:12px">Promo &amp; credits check →</a>
-      </div>
+      <div class="card-foot"><a class="btn" href="https://novita.ai/?ref=zdizyjb&amp;utm_source=affiliate" target="_blank" rel="sponsored noopener noreferrer">Try Novita AI</a></div>
     </div>
     
   </div>
@@ -159,33 +122,22 @@
 
 
 <script>
-const MODELS = [{"id": "google/lyria-3-clip-preview", "name": "Google: Lyria 3 Clip Preview", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/lyria-3-pro-preview", "name": "Google: Lyria 3 Pro Preview", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/lyria-4", "name": "Google: Lyria 4", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "z-ai/glm-5.3:free", "name": "Z.ai: GLM 5.3 (free)", "provider": "z-ai", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/gemma-4-26b-a4b-it:free", "name": "Google: Gemma 4 26B A4B (free)", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 262144, "is_free": true}, {"id": "google/gemma-4-31b-it:free", "name": "Google: Gemma 4 31B (free)", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 262144, "is_free": true}, {"id": "mistralai/mistral-nemo", "name": "Mistral: Mistral Nemo", "provider": "mistralai", "prompt_per_1m": 0.029, "completion_per_1m": 0.03, "context_length": 131072, "is_free": false}, {"id": "meta-llama/llama-3.1-8b-instruct", "name": "Meta: Llama 3.1 8B Instruct", "provider": "meta-llama", "prompt_per_1m": 0.02, "completion_per_1m": 0.04, "context_length": 131072, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash-1214", "name": "DeepSeek: DeepSeek V4.1 Flash 1214", "provider": "deepseek", "prompt_per_1m": 0.015, "completion_per_1m": 0.06, "context_length": 1048576, "is_free": false}, {"id": "mistralai/mistral-small-24b-instruct-2501", "name": "Mistral: Mistral Small 3", "provider": "mistralai", "prompt_per_1m": 0.05, "completion_per_1m": 0.08, "context_length": 32768, "is_free": false}, {"id": "google/gemma-3-4b-it", "name": "Google: Gemma 3 4B", "provider": "google", "prompt_per_1m": 0.05, "completion_per_1m": 0.1, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3.7-flash", "name": "Qwen: Qwen3.7 Flash", "provider": "qwen", "prompt_per_1m": 0.03, "completion_per_1m": 0.13, "context_length": 1000000, "is_free": false}, {"id": "openai/gpt-oss-20b", "name": "OpenAI: gpt-oss-20b", "provider": "openai", "prompt_per_1m": 0.03, "completion_per_1m": 0.13, "context_length": 131072, "is_free": false}, {"id": "mistralai/mistral-5-nano", "name": "Mistral: Mistral 5 Nano", "provider": "mistralai", "prompt_per_1m": 0.042, "completion_per_1m": 0.12, "context_length": 1048576, "is_free": false}, {"id": "mistralai/ministral-3b-2512", "name": "Mistral: Ministral 3 3B 2512", "provider": "mistralai", "prompt_per_1m": 0.1, "completion_per_1m": 0.1, "context_length": 131072, "is_free": false}, {"id": "google/gemma-3-12b-it", "name": "Google: Gemma 3 12B", "provider": "google", "prompt_per_1m": 0.05, "completion_per_1m": 0.15, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3.5-9b", "name": "Qwen: Qwen3.5-9B", "provider": "qwen", "prompt_per_1m": 0.085, "completion_per_1m": 0.125, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v4-flash-0731", "name": "DeepSeek: DeepSeek V4 Flash 0731", "provider": "deepseek", "prompt_per_1m": 0.06, "completion_per_1m": 0.18, "context_length": 1048576, "is_free": false}, {"id": "google/gemma-4-26b-a4b-it", "name": "Google: Gemma 4 26B A4B", "provider": "google", "prompt_per_1m": 0.0638, "completion_per_1m": 0.1913, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v4-flash", "name": "DeepSeek: DeepSeek V4 Flash 0423", "provider": "deepseek", "prompt_per_1m": 0.09, "completion_per_1m": 0.18, "context_length": 1048576, "is_free": false}, {"id": "mistralai/mistral-small-3.2-24b-instruct", "name": "Mistral: Mistral Small 3.2 24B", "provider": "mistralai", "prompt_per_1m": 0.075, "completion_per_1m": 0.2, "context_length": 131072, "is_free": false}, {"id": "google/gemma-4-31b-it", "name": "Google: Gemma 4 31B", "provider": "google", "prompt_per_1m": 0.103, "completion_per_1m": 0.173, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash", "name": "DeepSeek: DeepSeek V4.1 Flash", "provider": "deepseek", "prompt_per_1m": 0.05, "completion_per_1m": 0.24, "context_length": 1048576, "is_free": false}, {"id": "mistralai/ministral-8b-2512", "name": "Mistral: Ministral 3 8B 2512", "provider": "mistralai", "prompt_per_1m": 0.15, "completion_per_1m": 0.15, "context_length": 262144, "is_free": false}, {"id": "mistralai/mistral-5-flash", "name": "Mistral: Mistral 5 Flash", "provider": "mistralai", "prompt_per_1m": 0.084, "completion_per_1m": 0.24, "context_length": 1048576, "is_free": false}, {"id": "z-ai/glm-5.3-flash", "name": "Z.ai: GLM 5.3 Flash", "provider": "z-ai", "prompt_per_1m": 0.075, "completion_per_1m": 0.25, "context_length": 1048576, "is_free": false}, {"id": "qwen/qwen3.5-flash-02-23", "name": "Qwen: Qwen3.5-Flash", "provider": "qwen", "prompt_per_1m": 0.065, "completion_per_1m": 0.26, "context_length": 1000000, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash-1017", "name": "DeepSeek: DeepSeek V4.1 Flash 1017", "provider": "deepseek", "prompt_per_1m": 0.04, "completion_per_1m": 0.3, "context_length": 1048576, "is_free": false}, {"id": "qwen/qwen3-coder-30b-a3b-instruct", "name": "Qwen: Qwen3 Coder 30B A3B Instruct", "provider": "qwen", "prompt_per_1m": 0.07, "completion_per_1m": 0.28, "context_length": 262144, "is_free": false}, {"id": "meta-llama/llama-guard-4-12b", "name": "Meta: Llama Guard 4 12B", "provider": "meta-llama", "prompt_per_1m": 0.18, "completion_per_1m": 0.18, "context_length": 163840, "is_free": false}, {"id": "qwen/qwen3-14b", "name": "Qwen: Qwen3 14B", "provider": "qwen", "prompt_per_1m": 0.12, "completion_per_1m": 0.24, "context_length": 40960, "is_free": false}, {"id": "qwen/qwen3-32b", "name": "Qwen: Qwen3 32B", "provider": "qwen", "prompt_per_1m": 0.08, "completion_per_1m": 0.28, "context_length": 131072, "is_free": false}, {"id": "minimax/minimax-m3.1-flash", "name": "MiniMax: MiniMax M3.1 Flash", "provider": "minimax", "prompt_per_1m": 0.075, "completion_per_1m": 0.3, "context_length": 1048576, "is_free": false}, {"id": "meta-llama/llama-3.2-3b-instruct", "name": "Meta: Llama 3.2 3B Instruct", "provider": "meta-llama", "prompt_per_1m": 0.05, "completion_per_1m": 0.33, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3-30b-a3b-instruct-2507", "name": "Qwen: Qwen3 30B A3B Instruct 2507", "provider": "qwen", "prompt_per_1m": 0.09, "completion_per_1m": 0.3, "context_length": 262144, "is_free": false}, {"id": "meta-llama/llama-4-scout", "name": "Meta: Llama 4 Scout", "provider": "meta-llama", "prompt_per_1m": 0.1, "completion_per_1m": 0.3, "context_length": 1310720, "is_free": false}, {"id": "mistralai/ministral-14b-2512", "name": "Mistral: Ministral 3 14B 2512", "provider": "mistralai", "prompt_per_1m": 0.2, "completion_per_1m": 0.2, "context_length": 262144, "is_free": false}, {"id": "mistralai/voxtral-small-24b-2507", "name": "Mistral: Voxtral Small 24B 2507", "provider": "mistralai", "prompt_per_1m": 0.1, "completion_per_1m": 0.3, "context_length": 32768, "is_free": false}, {"id": "qwen/qwen4-35b-a3b", "name": "Qwen: Qwen4 35B A3B", "provider": "qwen", "prompt_per_1m": 0.06, "completion_per_1m": 0.36, "context_length": 1048576, "is_free": false}, {"id": "openai/gpt-oss-120b", "name": "OpenAI: gpt-oss-120b", "provider": "openai", "prompt_per_1m": 0.09, "completion_per_1m": 0.36, "context_length": 131072, "is_free": false}, {"id": "openai/gpt-5-nano", "name": "OpenAI: GPT-5 Nano", "provider": "openai", "prompt_per_1m": 0.05, "completion_per_1m": 0.4, "context_length": 400000, "is_free": false}, {"id": "z-ai/glm-4.7-flash", "name": "Z.ai: GLM 4.7 Flash", "provider": "z-ai", "prompt_per_1m": 0.0605, "completion_per_1m": 0.4, "context_length": 131072, "is_free": false}, {"id": "google/gemini-2.5-flash-lite", "name": "Google: Gemini 2.5 Flash Lite", "provider": "google", "prompt_per_1m": 0.1, "completion_per_1m": 0.4, "context_length": 1048576, "is_free": false}, {"id": "openai/gpt-4.1-nano", "name": "OpenAI: GPT-4.1 Nano", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.4, "context_length": 1047576, "is_free": false}, {"id": "openai/gpt-oss-safeguard-20b", "name": "OpenAI: gpt-oss-safeguard-20b", "provider": "openai", "prompt_per_1m": 0.17, "completion_per_1m": 0.36, "context_length": 131072, "is_free": false}, {"id": "google/gemma-3-27b-it", "name": "Google: Gemma 3 27B", "provider": "google", "prompt_per_1m": 0.08, "completion_per_1m": 0.45, "context_length": 131072, "is_free": false}, {"id": "openai/gpt-6-luna-pro", "name": "OpenAI: GPT-6 Luna Pro", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1050000, "is_free": false}, {"id": "openai/gpt-6-luna", "name": "OpenAI: GPT-6 Luna", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1050000, "is_free": false}, {"id": "anthropic/claude-haiku-5.5", "name": "Anthropic: Claude Haiku 5.5", "provider": "anthropic", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3.8-omni-flash", "name": "Qwen: Qwen3.8 Omni Flash", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.47, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3.8-flash", "name": "Qwen: Qwen3.8 Flash", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.47, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3-30b-a3b", "name": "Qwen: Qwen3 30B A3B", "provider": "qwen", "prompt_per_1m": 0.12, "completion_per_1m": 0.5, "context_length": 40960, "is_free": false}, {"id": "qwen/qwen3-235b-a22b-2507", "name": "Qwen: Qwen3 235B A22B Instruct 2507", "provider": "qwen", "prompt_per_1m": 0.09, "completion_per_1m": 0.55, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v3.2", "name": "DeepSeek: DeepSeek V3.2", "provider": "deepseek", "prompt_per_1m": 0.26, "completion_per_1m": 0.38, "context_length": 163840, "is_free": false}, {"id": "deepseek/deepseek-v3.2-exp", "name": "DeepSeek: DeepSeek V3.2 Exp", "provider": "deepseek", "prompt_per_1m": 0.27, "completion_per_1m": 0.41, "context_length": 163840, "is_free": false}, {"id": "mistralai/mistral-small-2603", "name": "Mistral: Mistral Small 4", "provider": "mistralai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 262144, "is_free": false}, {"id": "qwen/qwen3-vl-30b-a3b-instruct", "name": "Qwen: Qwen3 VL 30B A3B Instruct", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 262144, "is_free": false}, {"id": "openai/gpt-4o-mini", "name": "OpenAI: GPT-4o-mini", "provider": "openai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 128000, "is_free": false}, {"id": "openai/gpt-4o-mini-2024-07-18", "name": "OpenAI: GPT-4o-mini (2024-07-18)", "provider": "openai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 128000, "is_free": false}, {"id": "qwen/qwen-2.5-72b-instruct", "name": "Qwen2.5 72B Instruct", "provider": "qwen", "prompt_per_1m": 0.36, "completion_per_1m": 0.4, "context_length": 32768, "is_free": false}];
-const PRESETS = {
-  rag:   { reqs: 1000, inT: 2000, outT: 200 },
-  chat:  { reqs: 1000, inT: 800,  outT: 800 },
-  agent: { reqs: 1000, inT: 600,  outT: 2400 },
-};
+const MODELS = [{"id": "google/lyria-3-clip-preview", "name": "Google: Lyria 3 Clip Preview", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/lyria-3-pro-preview", "name": "Google: Lyria 3 Pro Preview", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/lyria-4", "name": "Google: Lyria 4", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "z-ai/glm-5.3:free", "name": "Z.ai: GLM 5.3 (free)", "provider": "z-ai", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 1048576, "is_free": true}, {"id": "google/gemma-4-26b-a4b-it:free", "name": "Google: Gemma 4 26B A4B (free)", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 262144, "is_free": true}, {"id": "google/gemma-4-31b-it:free", "name": "Google: Gemma 4 31B (free)", "provider": "google", "prompt_per_1m": 0.0, "completion_per_1m": 0.0, "context_length": 262144, "is_free": true}, {"id": "mistralai/mistral-nemo", "name": "Mistral: Mistral Nemo", "provider": "mistralai", "prompt_per_1m": 0.029, "completion_per_1m": 0.03, "context_length": 131072, "is_free": false}, {"id": "meta-llama/llama-3.1-8b-instruct", "name": "Meta: Llama 3.1 8B Instruct", "provider": "meta-llama", "prompt_per_1m": 0.02, "completion_per_1m": 0.04, "context_length": 131072, "is_free": false}, {"id": "mistralai/mistral-small-24b-instruct-2501", "name": "Mistral: Mistral Small 3", "provider": "mistralai", "prompt_per_1m": 0.05, "completion_per_1m": 0.08, "context_length": 32768, "is_free": false}, {"id": "google/gemma-3-4b-it", "name": "Google: Gemma 3 4B", "provider": "google", "prompt_per_1m": 0.05, "completion_per_1m": 0.1, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3.7-flash", "name": "Qwen: Qwen3.7 Flash", "provider": "qwen", "prompt_per_1m": 0.03, "completion_per_1m": 0.13, "context_length": 1000000, "is_free": false}, {"id": "openai/gpt-oss-20b", "name": "OpenAI: gpt-oss-20b", "provider": "openai", "prompt_per_1m": 0.03, "completion_per_1m": 0.13, "context_length": 131072, "is_free": false}, {"id": "mistralai/mistral-5-nano", "name": "Mistral: Mistral 5 Nano", "provider": "mistralai", "prompt_per_1m": 0.042, "completion_per_1m": 0.12, "context_length": 1048576, "is_free": false}, {"id": "mistralai/ministral-3b-2512", "name": "Mistral: Ministral 3 3B 2512", "provider": "mistralai", "prompt_per_1m": 0.1, "completion_per_1m": 0.1, "context_length": 131072, "is_free": false}, {"id": "google/gemma-3-12b-it", "name": "Google: Gemma 3 12B", "provider": "google", "prompt_per_1m": 0.05, "completion_per_1m": 0.15, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3.5-9b", "name": "Qwen: Qwen3.5-9B", "provider": "qwen", "prompt_per_1m": 0.085, "completion_per_1m": 0.125, "context_length": 262144, "is_free": false}, {"id": "google/gemma-4-31b-it", "name": "Google: Gemma 4 31B", "provider": "google", "prompt_per_1m": 0.079, "completion_per_1m": 0.132, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v4-flash-0731", "name": "DeepSeek: DeepSeek V4 Flash 0731", "provider": "deepseek", "prompt_per_1m": 0.06, "completion_per_1m": 0.18, "context_length": 1048576, "is_free": false}, {"id": "google/gemma-4-26b-a4b-it", "name": "Google: Gemma 4 26B A4B", "provider": "google", "prompt_per_1m": 0.0638, "completion_per_1m": 0.1913, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v4-flash", "name": "DeepSeek: DeepSeek V4 Flash 0423", "provider": "deepseek", "prompt_per_1m": 0.09, "completion_per_1m": 0.18, "context_length": 1048576, "is_free": false}, {"id": "mistralai/mistral-small-3.2-24b-instruct", "name": "Mistral: Mistral Small 3.2 24B", "provider": "mistralai", "prompt_per_1m": 0.075, "completion_per_1m": 0.2, "context_length": 131072, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash", "name": "DeepSeek: DeepSeek V4.1 Flash", "provider": "deepseek", "prompt_per_1m": 0.05, "completion_per_1m": 0.24, "context_length": 1048576, "is_free": false}, {"id": "mistralai/ministral-8b-2512", "name": "Mistral: Ministral 3 8B 2512", "provider": "mistralai", "prompt_per_1m": 0.15, "completion_per_1m": 0.15, "context_length": 262144, "is_free": false}, {"id": "mistralai/mistral-5-flash", "name": "Mistral: Mistral 5 Flash", "provider": "mistralai", "prompt_per_1m": 0.084, "completion_per_1m": 0.24, "context_length": 1048576, "is_free": false}, {"id": "z-ai/glm-5.3-flash", "name": "Z.ai: GLM 5.3 Flash", "provider": "z-ai", "prompt_per_1m": 0.075, "completion_per_1m": 0.25, "context_length": 1048576, "is_free": false}, {"id": "qwen/qwen3.5-flash-02-23", "name": "Qwen: Qwen3.5-Flash", "provider": "qwen", "prompt_per_1m": 0.065, "completion_per_1m": 0.26, "context_length": 1000000, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash-1017", "name": "DeepSeek: DeepSeek V4.1 Flash 1017", "provider": "deepseek", "prompt_per_1m": 0.04, "completion_per_1m": 0.3, "context_length": 1048576, "is_free": false}, {"id": "qwen/qwen3-coder-30b-a3b-instruct", "name": "Qwen: Qwen3 Coder 30B A3B Instruct", "provider": "qwen", "prompt_per_1m": 0.07, "completion_per_1m": 0.28, "context_length": 262144, "is_free": false}, {"id": "meta-llama/llama-guard-4-12b", "name": "Meta: Llama Guard 4 12B", "provider": "meta-llama", "prompt_per_1m": 0.18, "completion_per_1m": 0.18, "context_length": 163840, "is_free": false}, {"id": "qwen/qwen3-14b", "name": "Qwen: Qwen3 14B", "provider": "qwen", "prompt_per_1m": 0.12, "completion_per_1m": 0.24, "context_length": 40960, "is_free": false}, {"id": "qwen/qwen3-32b", "name": "Qwen: Qwen3 32B", "provider": "qwen", "prompt_per_1m": 0.08, "completion_per_1m": 0.28, "context_length": 131072, "is_free": false}, {"id": "meta-llama/llama-3.2-3b-instruct", "name": "Meta: Llama 3.2 3B Instruct", "provider": "meta-llama", "prompt_per_1m": 0.05, "completion_per_1m": 0.33, "context_length": 131072, "is_free": false}, {"id": "qwen/qwen3-30b-a3b-instruct-2507", "name": "Qwen: Qwen3 30B A3B Instruct 2507", "provider": "qwen", "prompt_per_1m": 0.09, "completion_per_1m": 0.3, "context_length": 262144, "is_free": false}, {"id": "meta-llama/llama-4-scout", "name": "Meta: Llama 4 Scout", "provider": "meta-llama", "prompt_per_1m": 0.1, "completion_per_1m": 0.3, "context_length": 1310720, "is_free": false}, {"id": "mistralai/ministral-14b-2512", "name": "Mistral: Ministral 3 14B 2512", "provider": "mistralai", "prompt_per_1m": 0.2, "completion_per_1m": 0.2, "context_length": 262144, "is_free": false}, {"id": "mistralai/voxtral-small-24b-2507", "name": "Mistral: Voxtral Small 24B 2507", "provider": "mistralai", "prompt_per_1m": 0.1, "completion_per_1m": 0.3, "context_length": 32768, "is_free": false}, {"id": "qwen/qwen4-35b-a3b", "name": "Qwen: Qwen4 35B A3B", "provider": "qwen", "prompt_per_1m": 0.06, "completion_per_1m": 0.36, "context_length": 1048576, "is_free": false}, {"id": "openai/gpt-oss-120b", "name": "OpenAI: gpt-oss-120b", "provider": "openai", "prompt_per_1m": 0.09, "completion_per_1m": 0.36, "context_length": 131072, "is_free": false}, {"id": "openai/gpt-5-nano", "name": "OpenAI: GPT-5 Nano", "provider": "openai", "prompt_per_1m": 0.05, "completion_per_1m": 0.4, "context_length": 400000, "is_free": false}, {"id": "z-ai/glm-4.7-flash", "name": "Z.ai: GLM 4.7 Flash", "provider": "z-ai", "prompt_per_1m": 0.0605, "completion_per_1m": 0.4, "context_length": 131072, "is_free": false}, {"id": "google/gemini-2.5-flash-lite", "name": "Google: Gemini 2.5 Flash Lite", "provider": "google", "prompt_per_1m": 0.1, "completion_per_1m": 0.4, "context_length": 1048576, "is_free": false}, {"id": "openai/gpt-4.1-nano", "name": "OpenAI: GPT-4.1 Nano", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.4, "context_length": 1047576, "is_free": false}, {"id": "openai/gpt-oss-safeguard-20b", "name": "OpenAI: gpt-oss-safeguard-20b", "provider": "openai", "prompt_per_1m": 0.17, "completion_per_1m": 0.36, "context_length": 131072, "is_free": false}, {"id": "google/gemma-3-27b-it", "name": "Google: Gemma 3 27B", "provider": "google", "prompt_per_1m": 0.08, "completion_per_1m": 0.45, "context_length": 131072, "is_free": false}, {"id": "openai/gpt-6-luna-pro", "name": "OpenAI: GPT-6 Luna Pro", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1050000, "is_free": false}, {"id": "openai/gpt-6-luna", "name": "OpenAI: GPT-6 Luna", "provider": "openai", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1050000, "is_free": false}, {"id": "anthropic/claude-haiku-5.5", "name": "Anthropic: Claude Haiku 5.5", "provider": "anthropic", "prompt_per_1m": 0.1, "completion_per_1m": 0.5, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3.8-omni-flash", "name": "Qwen: Qwen3.8 Omni Flash", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.47, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3.8-flash", "name": "Qwen: Qwen3.8 Flash", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.47, "context_length": 1000000, "is_free": false}, {"id": "qwen/qwen3-30b-a3b", "name": "Qwen: Qwen3 30B A3B", "provider": "qwen", "prompt_per_1m": 0.12, "completion_per_1m": 0.5, "context_length": 40960, "is_free": false}, {"id": "qwen/qwen3-235b-a22b-2507", "name": "Qwen: Qwen3 235B A22B Instruct 2507", "provider": "qwen", "prompt_per_1m": 0.09, "completion_per_1m": 0.55, "context_length": 262144, "is_free": false}, {"id": "deepseek/deepseek-v3.2", "name": "DeepSeek: DeepSeek V3.2", "provider": "deepseek", "prompt_per_1m": 0.26, "completion_per_1m": 0.38, "context_length": 163840, "is_free": false}, {"id": "deepseek/deepseek-v3.2-exp", "name": "DeepSeek: DeepSeek V3.2 Exp", "provider": "deepseek", "prompt_per_1m": 0.27, "completion_per_1m": 0.41, "context_length": 163840, "is_free": false}, {"id": "deepseek/deepseek-v4.1-flash-1214", "name": "DeepSeek: DeepSeek V4.1 Flash 1214", "provider": "deepseek", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 1048576, "is_free": false}, {"id": "minimax/minimax-m3.1-flash", "name": "MiniMax: MiniMax M3.1 Flash", "provider": "minimax", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 1048576, "is_free": false}, {"id": "mistralai/mistral-small-2603", "name": "Mistral: Mistral Small 4", "provider": "mistralai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 262144, "is_free": false}, {"id": "qwen/qwen3-vl-30b-a3b-instruct", "name": "Qwen: Qwen3 VL 30B A3B Instruct", "provider": "qwen", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 262144, "is_free": false}, {"id": "openai/gpt-4o-mini", "name": "OpenAI: GPT-4o-mini", "provider": "openai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 128000, "is_free": false}, {"id": "openai/gpt-4o-mini-2024-07-18", "name": "OpenAI: GPT-4o-mini (2024-07-18)", "provider": "openai", "prompt_per_1m": 0.15, "completion_per_1m": 0.6, "context_length": 128000, "is_free": false}, {"id": "qwen/qwen-2.5-72b-instruct", "name": "Qwen2.5 72B Instruct", "provider": "qwen", "prompt_per_1m": 0.36, "completion_per_1m": 0.4, "context_length": 32768, "is_free": false}];
 function renderPrices() {
   const reqs = Math.max(1, Number(document.getElementById('reqPerDay').value || 500));
   const inT = Math.max(1, Number(document.getElementById('inTok').value || 1500));
   const outT = Math.max(1, Number(document.getElementById('outTok').value || 500));
   const q = (document.getElementById('llmSearch').value || '').trim().toLowerCase();
-  const hideFree = document.getElementById('hideFree').checked;
 
   const monthlyInM = (reqs * 30 * inT) / 1e6;
   const monthlyOutM = (reqs * 30 * outT) / 1e6;
-  const ratio = (outT / inT).toFixed(2);
   document.getElementById('tokenSummary').textContent =
-    `Workload: ${monthlyInM.toFixed(2)}M input + ${monthlyOutM.toFixed(2)}M output tokens / month (${(reqs*30).toLocaleString()} reqs · out/in ${ratio}x).`;
+    `Workload: ${monthlyInM.toFixed(2)}M input tokens + ${monthlyOutM.toFixed(2)}M output tokens / month (${(reqs*30).toLocaleString()} requests).`;
 
-  const rows = MODELS.filter(m => {
-    if (hideFree && m.is_free) return false;
-    return !q || (m.id + ' ' + m.name + ' ' + m.provider).toLowerCase().includes(q);
-  })
+  const rows = MODELS.filter(m => !q || (m.id + ' ' + m.name + ' ' + m.provider).toLowerCase().includes(q))
     .map(m => {
       const cost = m.is_free ? 0 : (monthlyInM * m.prompt_per_1m + monthlyOutM * m.completion_per_1m);
-      const mult = (!m.is_free && m.prompt_per_1m > 0) ? (m.completion_per_1m / m.prompt_per_1m) : null;
-      return { ...m, monthlyCost: cost, mult };
+      return { ...m, monthlyCost: cost };
     })
     .sort((a, b) => a.monthlyCost - b.monthlyCost);
 
@@ -195,24 +147,10 @@ function renderPrices() {
     <td>${Math.round(m.context_length/1000)}K</td>
     <td>${m.is_free ? '<span class="pill green">FREE</span>' : '$' + m.prompt_per_1m.toFixed(3)}</td>
     <td>${m.is_free ? '<span class="pill green">FREE</span>' : '$' + m.completion_per_1m.toFixed(3)}</td>
-    <td>${m.mult ? m.mult.toFixed(1) + 'x' : '—'}</td>
     <td><strong>${m.is_free ? '$0.00 / mo' : '$' + m.monthlyCost.toFixed(2) + ' / mo'}</strong></td>
-  </tr>`).join('') || '<tr><td colspan="7" style="text-align:center;color:var(--muted)">No matching models</td></tr>';
+  </tr>`).join('') || '<tr><td colspan="6" style="text-align:center;color:var(--muted)">No matching models</td></tr>';
 }
 ['reqPerDay','inTok','outTok','llmSearch'].forEach(id => document.getElementById(id).addEventListener('input', renderPrices));
-document.getElementById('hideFree').addEventListener('change', renderPrices);
-document.querySelectorAll('[data-preset]').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const p = PRESETS[btn.dataset.preset];
-    if (!p) return;
-    document.getElementById('reqPerDay').value = p.reqs;
-    document.getElementById('inTok').value = p.inT;
-    document.getElementById('outTok').value = p.outT;
-    document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    renderPrices();
-  });
-});
 renderPrices();
 </script>
 
@@ -221,7 +159,7 @@ renderPrices();
   <footer>
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-        <div><strong>FossDeals</strong> · Updated 2026-12-30 04:33 UTC · Built for indie hackers & self-hosters.</div>
+        <div><strong>FossDeals</strong> · Updated 2026-12-30 05:12 UTC · Built for indie hackers & self-hosters.</div>
         
         <div style="display:flex;gap:14px;flex-wrap:wrap">
           <a href="../about/">About</a>
