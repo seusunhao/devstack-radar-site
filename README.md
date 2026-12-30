@@ -1,7 +1,7 @@
 # FossDeals — Automated Open-Source AI, LLM Pricing, Cheap VPS & Self-Hosted Directory
 
 > Live Interactive Web Directory: **[https://fossdeals.com/](https://fossdeals.com/)**  
-> Auto-updated every 6 hours · Last sync: `2026-12-30 05:12 UTC`
+> Auto-updated every 6 hours · Last sync: `2026-12-30 11:12 UTC`
 
 ## Interactive Tools & Directories
 - [Trending Open-Source AI Tools & Models](https://fossdeals.com/ai/)
@@ -13,13 +13,13 @@
 - [Head-to-Head SaaS & VPS Comparisons](https://fossdeals.com/compare/)
 
 ## Today's Top Open-Source AI Picks
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 331,835) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 277,652) — The agent that grows with you
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 225,604) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 222,050) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,892) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,821) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
-- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 181,813) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** (GitHub · ★ 331,945) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (GitHub · ★ 277,850) — The agent that grows with you
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** (GitHub · ★ 225,730) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (GitHub · ★ 222,258) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- **[ollama/ollama](https://github.com/ollama/ollama)** (GitHub · ★ 191,921) — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** (GitHub · ★ 188,824) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** (GitHub · ★ 181,834) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos
 - **[huggingface/transformers](https://github.com/huggingface/transformers)** (GitHub · ★ 170,509) — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and 
 
 ## Cheapest Live LLM APIs (per 1M Tokens)
@@ -30,7 +30,7 @@
 - `qwen/qwen3.7-flash` — Input `$0.030` / Output `$0.130` (1000K ctx)
 - `openai/gpt-oss-20b` — Input `$0.030` / Output `$0.130` (131K ctx)
 - `mistralai/mistral-5-nano` — Input `$0.042` / Output `$0.120` (1048K ctx)
-- `mistralai/ministral-3b-2512` — Input `$0.100` / Output `$0.100` (131K ctx)
+- `google/gemma-4-31b-it` — Input `$0.061` / Output `$0.103` (262K ctx)
 
 ## Fresh Budget VPS Promos
 - **[Screenshots of a possible open, public domain VPS Administration and Billing Panel](https://lowendspirit.com/discussion/11920/screenshots-of-a-possible-open-public-domain-vps-administration-and-billing-panel)**
